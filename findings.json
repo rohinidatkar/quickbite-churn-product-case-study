@@ -1,0 +1,174 @@
+{
+  "funnel": {
+    "app_open": 90000,
+    "searched": 70243,
+    "added_to_cart": 30162,
+    "reached_checkout": 20796,
+    "paid": 12422
+  },
+  "step_conv_pct": {
+    "Searched": 78.0,
+    "Added to cart": 42.9,
+    "Reached checkout": 68.9,
+    "Paid": 59.7
+  },
+  "overall_conv_pct": 13.8,
+  "checkout_abandon_pct": 40.3,
+  "paid_by_fee": {
+    "Free": 73.7,
+    "\u20b919-29": 63.2,
+    "\u20b939": 57.7,
+    "\u20b949-59": 52.6
+  },
+  "paid_by_eta": {
+    "\u226430": 61.4,
+    "31-40": 61.0,
+    "41-50": 58.7,
+    ">50 min": 53.4
+  },
+  "paid_by_platform": {
+    "Android": 58.9,
+    "iOS": 62.0
+  },
+  "high_friction_share_pct": 41.6,
+  "high_friction_paid_pct": 53.7,
+  "low_friction_paid_pct": 64.0,
+  "retention_m1_pct": 79.1,
+  "retention_m3_pct": 65.0,
+  "retention_m5_pct": 54.2,
+  "first_order_cohort": 12000,
+  "churn_rate_pct": 12.6,
+  "drivers": {
+    "Used a promo": {
+      "odds_ratio": 1.03,
+      "lo": 0.92,
+      "hi": 1.16,
+      "share_of_first_orders_pct": 39.36,
+      "churn_if_present_pct": 12.83,
+      "churn_if_absent_pct": 12.42
+    },
+    "Delivery fee \u2265 \u20b949": {
+      "odds_ratio": 1.07,
+      "lo": 0.94,
+      "hi": 1.2,
+      "share_of_first_orders_pct": 32.38,
+      "churn_if_present_pct": 12.97,
+      "churn_if_absent_pct": 12.4
+    },
+    "Missing item": {
+      "odds_ratio": 1.47,
+      "lo": 1.14,
+      "hi": 1.81,
+      "share_of_first_orders_pct": 6.6,
+      "churn_if_present_pct": 17.93,
+      "churn_if_absent_pct": 12.21
+    },
+    "Support >24h to resolve": {
+      "odds_ratio": 1.55,
+      "lo": 1.23,
+      "hi": 1.97,
+      "share_of_first_orders_pct": 3.91,
+      "churn_if_present_pct": 25.8,
+      "churn_if_absent_pct": 12.05
+    },
+    "Late >15 min": {
+      "odds_ratio": 1.62,
+      "lo": 1.44,
+      "hi": 1.86,
+      "share_of_first_orders_pct": 20.29,
+      "churn_if_present_pct": 17.82,
+      "churn_if_absent_pct": 11.25
+    },
+    "Order cancelled": {
+      "odds_ratio": 2.54,
+      "lo": 2.07,
+      "hi": 3.11,
+      "share_of_first_orders_pct": 4.24,
+      "churn_if_present_pct": 27.7,
+      "churn_if_absent_pct": 11.91
+    }
+  },
+  "bad_first_share_pct": 28.5,
+  "bad_first_churn_pct": 18.4,
+  "good_first_churn_pct": 10.3,
+  "review_themes": {
+    "variety": {
+      "reviews": 71,
+      "avg_rating": 4.5,
+      "share_pct": 3.2
+    },
+    "app_bugs": {
+      "reviews": 109,
+      "avg_rating": 2.5,
+      "share_pct": 5.0
+    },
+    "fast_delivery": {
+      "reviews": 189,
+      "avg_rating": 4.5,
+      "share_pct": 8.6
+    },
+    "good_offers": {
+      "reviews": 201,
+      "avg_rating": 4.5,
+      "share_pct": 9.1
+    },
+    "bad_support": {
+      "reviews": 233,
+      "avg_rating": 1.5,
+      "share_pct": 10.6
+    },
+    "missing_items": {
+      "reviews": 254,
+      "avg_rating": 1.5,
+      "share_pct": 11.5
+    },
+    "cold_food": {
+      "reviews": 307,
+      "avg_rating": 2.0,
+      "share_pct": 14.0
+    },
+    "late_delivery": {
+      "reviews": 385,
+      "avg_rating": 1.5,
+      "share_pct": 17.5
+    },
+    "hidden_fees": {
+      "reviews": 451,
+      "avg_rating": 1.6,
+      "share_pct": 20.5
+    }
+  },
+  "negative_review_share_pct": 71.7,
+  "top4_complaint_share_pct": 63.5,
+  "classifier_accuracy_pct": 90.7,
+  "rice_top3": [
+    "All-in price at cart (fees shown up front, no checkout surprises)",
+    "Instant refund for missing / cancelled items (no ticket needed)",
+    "Android checkout performance fixes"
+  ],
+  "impact": [
+    {
+      "fix_pct_of_gap": 25,
+      "users_retained": 69,
+      "retention_revenue_inr": 66995,
+      "checkout_conversion_uplift_pp": 1.1
+    },
+    {
+      "fix_pct_of_gap": 50,
+      "users_retained": 139,
+      "retention_revenue_inr": 133990,
+      "checkout_conversion_uplift_pp": 2.1
+    }
+  ],
+  "orders_per_retained_user_30_90d": 2.78,
+  "aov_inr": 348,
+  "ab_test": {
+    "baseline_checkout_conv_pct": 59.7,
+    "mde_pp": 2.0,
+    "alpha": 0.05,
+    "power": 0.8,
+    "sessions_per_arm": 9440
+  },
+  "users": 12000,
+  "orders": 87033
+}

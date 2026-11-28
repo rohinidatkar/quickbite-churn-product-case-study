@@ -1,0 +1,2201 @@
+review_id,review_date,rating,platform,review_text
+R00000,2025-03-24,1,Android,"Order arrived 62 minutes late, food was cold and nobody told me."
+R00001,2025-08-15,2,Android,"Promised 30 min, got it in 70. Never again."
+R00002,2025-07-12,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00003,2025-11-19,3,Android,Search is slow and the app freezes on my phone.
+R00004,2025-03-04,4,iOS,"Arrived before time, rider was polite. Very happy."
+R00005,2025-08-19,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00006,2025-04-22,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00007,2025-09-22,1,Android,Customer care closed my ticket without solving anything.
+R00008,2025-03-02,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00009,2025-09-10,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00010,2025-12-12,4,Android,Best deals compared to other apps.
+R00011,2025-03-18,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00012,2025-09-02,1,Android,One item missing from my order and I still paid in full.
+R00013,2025-10-07,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00014,2025-12-22,2,Android,Customer care closed my ticket without solving anything.
+R00015,2025-09-19,4,iOS,Quick and reliable. Tracking was accurate.
+R00016,2025-03-07,1,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00017,2025-04-03,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00018,2025-08-17,5,iOS,Quick and reliable. Tracking was accurate.
+R00019,2025-11-15,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00020,2025-10-23,3,Android,App crashed on payment and I got charged twice.
+R00021,2025-12-25,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00022,2025-07-30,4,Android,"Nice offers and cashback, saves a lot of money."
+R00023,2025-09-19,2,iOS,"Order arrived 63 minutes late, food was cold and nobody told me."
+R00024,2025-08-24,1,Android,One item missing from my order and I still paid in full.
+R00025,2025-09-11,2,Android,Coupon would not apply and the app kept logging me out.
+R00026,2025-07-31,2,iOS,Customer care closed my ticket without solving anything.
+R00027,2025-05-16,4,Android,Best deals compared to other apps.
+R00028,2025-06-20,3,iOS,Coupon would not apply and the app kept logging me out.
+R00029,2025-08-15,2,iOS,"Order arrived 38 minutes late, food was cold and nobody told me."
+R00030,2025-05-15,1,Android,"Promised 30 min, got it in 70. Never again."
+R00031,2025-03-23,1,Android,"Promised 30 min, got it in 70. Never again."
+R00032,2025-11-30,3,iOS,Fries were stale and the curry had leaked everywhere.
+R00033,2025-09-03,3,iOS,App crashed on payment and I got charged twice.
+R00034,2025-09-22,2,Android,So many extra charges! The menu price means nothing.
+R00035,2025-04-15,1,Android,Customer care closed my ticket without solving anything.
+R00036,2025-11-25,1,iOS,Missing items again. Third time this month.
+R00037,2025-04-24,1,Android,"Promised 30 min, got it in 70. Never again."
+R00038,2025-04-07,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00039,2025-11-06,2,iOS,"Received the wrong dish, half the order was missing."
+R00040,2025-03-27,5,iOS,"Great discounts on first order, loved the coupons!"
+R00041,2025-10-03,1,iOS,Missing items again. Third time this month.
+R00042,2025-03-11,2,Android,Search is slow and the app freezes on my phone.
+R00043,2025-10-19,1,Android,"Order arrived 24 minutes late, food was cold and nobody told me."
+R00044,2025-09-10,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00045,2025-11-13,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00046,2025-04-01,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00047,2025-07-30,2,Android,"Promised 30 min, got it in 70. Never again."
+R00048,2025-09-28,1,iOS,"Order arrived 64 minutes late, food was cold and nobody told me."
+R00049,2025-07-19,5,iOS,Love the choice of cuisines and clean app design.
+R00050,2025-11-09,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00051,2025-05-12,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00052,2025-04-21,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00053,2025-03-25,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00054,2025-09-05,2,iOS,Customer care closed my ticket without solving anything.
+R00055,2025-03-30,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00056,2025-05-23,5,iOS,"Great discounts on first order, loved the coupons!"
+R00057,2025-09-16,1,iOS,So many extra charges! The menu price means nothing.
+R00058,2025-12-03,1,iOS,"Received the wrong dish, half the order was missing."
+R00059,2025-09-22,4,Android,"Nice offers and cashback, saves a lot of money."
+R00060,2025-06-22,3,Android,Search is slow and the app freezes on my phone.
+R00061,2025-12-05,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00062,2025-06-12,1,Android,"Order arrived 68 minutes late, food was cold and nobody told me."
+R00063,2025-04-02,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00064,2025-10-15,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00065,2025-07-17,5,Android,"Super fast delivery, hot food in 20 minutes."
+R00066,2025-11-20,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00067,2025-11-15,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00068,2025-09-26,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00069,2025-10-30,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00070,2025-09-15,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00071,2025-05-27,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00072,2025-05-12,2,Android,Customer care closed my ticket without solving anything.
+R00073,2025-04-11,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00074,2025-06-14,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00075,2025-09-05,1,iOS,One item missing from my order and I still paid in full.
+R00076,2025-08-12,2,Android,Missing items again. Third time this month.
+R00077,2025-05-09,2,Android,Coupon would not apply and the app kept logging me out.
+R00078,2025-08-16,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00079,2025-03-22,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00080,2025-07-03,1,Android,"Order arrived 43 minutes late, food was cold and nobody told me."
+R00081,2025-12-02,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00082,2025-08-07,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00083,2025-07-03,5,Android,"Great discounts on first order, loved the coupons!"
+R00084,2025-03-25,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00085,2025-05-27,1,Android,"Order arrived 71 minutes late, food was cold and nobody told me."
+R00086,2025-09-22,1,iOS,So many extra charges! The menu price means nothing.
+R00087,2025-08-13,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00088,2025-05-24,2,iOS,Fries were stale and the curry had leaked everywhere.
+R00089,2025-09-04,1,Android,Customer care closed my ticket without solving anything.
+R00090,2025-06-03,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00091,2025-12-07,1,Android,Customer care closed my ticket without solving anything.
+R00092,2025-07-31,4,Android,"Great discounts on first order, loved the coupons!"
+R00093,2025-11-20,1,Android,Customer care closed my ticket without solving anything.
+R00094,2025-12-05,2,Android,Fries were stale and the curry had leaked everywhere.
+R00095,2025-04-23,1,Android,"Order arrived 52 minutes late, food was cold and nobody told me."
+R00096,2025-06-17,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00097,2025-09-22,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00098,2025-12-10,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R00099,2025-06-17,1,Android,So many extra charges! The menu price means nothing.
+R00100,2025-03-03,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00101,2025-08-28,1,Android,"Promised 30 min, got it in 70. Never again."
+R00102,2025-12-20,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00103,2025-08-10,1,Android,One item missing from my order and I still paid in full.
+R00104,2025-05-30,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00105,2025-10-18,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00106,2025-04-26,1,Android,"Promised 30 min, got it in 70. Never again."
+R00107,2025-09-14,5,Android,"Arrived before time, rider was polite. Very happy."
+R00108,2025-04-02,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00109,2025-12-12,1,Android,"Promised 30 min, got it in 70. Never again."
+R00110,2025-05-14,2,Android,"Order arrived 38 minutes late, food was cold and nobody told me."
+R00111,2025-10-09,3,iOS,Coupon would not apply and the app kept logging me out.
+R00112,2025-11-08,4,Android,Best deals compared to other apps.
+R00113,2025-06-13,2,Android,Missing items again. Third time this month.
+R00114,2025-03-17,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R00115,2025-10-07,1,Android,Missing items again. Third time this month.
+R00116,2025-06-28,2,Android,"Order arrived 65 minutes late, food was cold and nobody told me."
+R00117,2025-10-06,1,Android,One item missing from my order and I still paid in full.
+R00118,2025-09-14,1,Android,"Received the wrong dish, half the order was missing."
+R00119,2025-07-02,1,Android,"Promised 30 min, got it in 70. Never again."
+R00120,2025-08-12,1,iOS,"Received the wrong dish, half the order was missing."
+R00121,2025-09-21,5,iOS,Best deals compared to other apps.
+R00122,2025-03-14,2,iOS,Missing items again. Third time this month.
+R00123,2025-11-21,2,Android,So many extra charges! The menu price means nothing.
+R00124,2025-03-23,5,iOS,Best deals compared to other apps.
+R00125,2025-11-05,1,Android,Customer care closed my ticket without solving anything.
+R00126,2025-07-29,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00127,2025-06-14,4,Android,"Great discounts on first order, loved the coupons!"
+R00128,2025-12-10,3,iOS,Coupon would not apply and the app kept logging me out.
+R00129,2025-03-21,3,iOS,App crashed on payment and I got charged twice.
+R00130,2025-11-03,1,Android,"Received the wrong dish, half the order was missing."
+R00131,2025-08-18,5,Android,"Huge variety of restaurants, easy to find what I want."
+R00132,2025-06-14,2,iOS,Missing items again. Third time this month.
+R00133,2025-06-11,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00134,2025-09-19,1,Android,Customer care closed my ticket without solving anything.
+R00135,2025-09-01,1,Android,Missing items again. Third time this month.
+R00136,2025-08-04,1,Android,"Order arrived 20 minutes late, food was cold and nobody told me."
+R00137,2025-08-13,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00138,2025-05-23,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00139,2025-11-24,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00140,2025-09-16,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00141,2025-06-03,3,iOS,Fries were stale and the curry had leaked everywhere.
+R00142,2025-07-28,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00143,2025-04-21,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00144,2025-06-01,1,Android,"Order arrived 37 minutes late, food was cold and nobody told me."
+R00145,2025-08-15,5,Android,Quick and reliable. Tracking was accurate.
+R00146,2025-05-08,4,Android,Love the choice of cuisines and clean app design.
+R00147,2025-03-20,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00148,2025-11-04,2,Android,"Promised 30 min, got it in 70. Never again."
+R00149,2025-05-18,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00150,2025-03-03,1,Android,Customer care closed my ticket without solving anything.
+R00151,2025-10-18,3,Android,Fries were stale and the curry had leaked everywhere.
+R00152,2025-04-21,5,Android,Best deals compared to other apps.
+R00153,2025-12-01,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00154,2025-09-20,2,Android,"Order arrived 49 minutes late, food was cold and nobody told me."
+R00155,2025-03-28,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00156,2025-06-05,1,Android,Missing items again. Third time this month.
+R00157,2025-10-08,1,iOS,One item missing from my order and I still paid in full.
+R00158,2025-04-06,2,Android,One item missing from my order and I still paid in full.
+R00159,2025-09-30,2,iOS,"Promised 30 min, got it in 70. Never again."
+R00160,2025-04-12,4,Android,"Arrived before time, rider was polite. Very happy."
+R00161,2025-11-25,1,Android,"Received the wrong dish, half the order was missing."
+R00162,2025-08-24,2,Android,Customer care closed my ticket without solving anything.
+R00163,2025-08-18,1,Android,"Order arrived 20 minutes late, food was cold and nobody told me."
+R00164,2025-11-17,1,Android,"Order arrived 53 minutes late, food was cold and nobody told me."
+R00165,2025-12-13,1,Android,"Received the wrong dish, half the order was missing."
+R00166,2025-04-28,5,iOS,"Arrived before time, rider was polite. Very happy."
+R00167,2025-12-21,2,iOS,Customer care closed my ticket without solving anything.
+R00168,2025-04-22,5,Android,Best deals compared to other apps.
+R00169,2025-05-22,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00170,2025-05-06,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00171,2025-05-13,2,Android,Search is slow and the app freezes on my phone.
+R00172,2025-03-12,5,Android,"Nice offers and cashback, saves a lot of money."
+R00173,2025-06-07,1,iOS,"Received the wrong dish, half the order was missing."
+R00174,2025-08-06,1,Android,"Order arrived 70 minutes late, food was cold and nobody told me."
+R00175,2025-06-16,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00176,2025-08-05,5,Android,Quick and reliable. Tracking was accurate.
+R00177,2025-06-02,5,iOS,Best deals compared to other apps.
+R00178,2025-05-27,2,Android,"Promised 30 min, got it in 70. Never again."
+R00179,2025-11-08,1,Android,"Order arrived 23 minutes late, food was cold and nobody told me."
+R00180,2025-03-15,3,Android,Fries were stale and the curry had leaked everywhere.
+R00181,2025-05-31,2,Android,One item missing from my order and I still paid in full.
+R00182,2025-05-01,1,Android,One item missing from my order and I still paid in full.
+R00183,2025-06-25,2,Android,One item missing from my order and I still paid in full.
+R00184,2025-12-06,1,Android,So many extra charges! The menu price means nothing.
+R00185,2025-10-16,2,Android,Fries were stale and the curry had leaked everywhere.
+R00186,2025-11-11,4,Android,Quick and reliable. Tracking was accurate.
+R00187,2025-11-06,1,iOS,Customer care closed my ticket without solving anything.
+R00188,2025-08-18,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00189,2025-06-12,2,Android,Customer care closed my ticket without solving anything.
+R00190,2025-03-02,2,iOS,"Order arrived 42 minutes late, food was cold and nobody told me."
+R00191,2025-04-20,5,Android,"Nice offers and cashback, saves a lot of money."
+R00192,2025-06-23,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00193,2025-10-22,1,iOS,"Received the wrong dish, half the order was missing."
+R00194,2025-08-02,2,Android,App crashed on payment and I got charged twice.
+R00195,2025-11-01,2,Android,Fries were stale and the curry had leaked everywhere.
+R00196,2025-11-19,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00197,2025-11-01,2,Android,App crashed on payment and I got charged twice.
+R00198,2025-06-01,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00199,2025-05-27,1,Android,"Received the wrong dish, half the order was missing."
+R00200,2025-07-04,2,Android,"Order arrived 52 minutes late, food was cold and nobody told me."
+R00201,2025-10-27,5,Android,Love the choice of cuisines and clean app design.
+R00202,2025-11-29,4,Android,Love the choice of cuisines and clean app design.
+R00203,2025-12-11,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00204,2025-06-03,5,iOS,"Huge variety of restaurants, easy to find what I want."
+R00205,2025-09-11,4,Android,"Nice offers and cashback, saves a lot of money."
+R00206,2025-03-07,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00207,2025-08-23,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00208,2025-12-01,5,Android,"Arrived before time, rider was polite. Very happy."
+R00209,2025-08-05,4,Android,Quick and reliable. Tracking was accurate.
+R00210,2025-09-20,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00211,2025-08-23,2,iOS,Customer care closed my ticket without solving anything.
+R00212,2025-04-04,2,Android,Search is slow and the app freezes on my phone.
+R00213,2025-07-21,4,Android,"Arrived before time, rider was polite. Very happy."
+R00214,2025-09-25,5,iOS,"Nice offers and cashback, saves a lot of money."
+R00215,2025-09-13,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00216,2025-04-12,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00217,2025-06-25,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00218,2025-05-30,5,iOS,Best deals compared to other apps.
+R00219,2025-12-09,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00220,2025-07-06,5,Android,Quick and reliable. Tracking was accurate.
+R00221,2025-09-11,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00222,2025-08-21,5,iOS,"Arrived before time, rider was polite. Very happy."
+R00223,2025-09-24,2,Android,So many extra charges! The menu price means nothing.
+R00224,2025-12-06,5,Android,"Super fast delivery, hot food in 20 minutes."
+R00225,2025-09-09,2,Android,"Promised 30 min, got it in 70. Never again."
+R00226,2025-07-30,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00227,2025-10-03,1,Android,So many extra charges! The menu price means nothing.
+R00228,2025-08-16,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00229,2025-10-05,4,Android,Quick and reliable. Tracking was accurate.
+R00230,2025-04-16,1,Android,"Promised 30 min, got it in 70. Never again."
+R00231,2025-04-14,1,Android,"Received the wrong dish, half the order was missing."
+R00232,2025-12-01,2,iOS,"Order arrived 39 minutes late, food was cold and nobody told me."
+R00233,2025-11-20,5,Android,"Great discounts on first order, loved the coupons!"
+R00234,2025-08-17,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00235,2025-09-25,5,Android,Quick and reliable. Tracking was accurate.
+R00236,2025-11-12,2,Android,"Order arrived 57 minutes late, food was cold and nobody told me."
+R00237,2025-08-21,2,Android,So many extra charges! The menu price means nothing.
+R00238,2025-04-23,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00239,2025-09-19,2,Android,"Order arrived 27 minutes late, food was cold and nobody told me."
+R00240,2025-06-01,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00241,2025-10-28,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00242,2025-11-07,2,iOS,"Order arrived 22 minutes late, food was cold and nobody told me."
+R00243,2025-11-04,1,Android,So many extra charges! The menu price means nothing.
+R00244,2025-12-21,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00245,2025-07-27,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00246,2025-10-24,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00247,2025-12-22,4,Android,"Great discounts on first order, loved the coupons!"
+R00248,2025-04-03,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00249,2025-11-28,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00250,2025-11-13,2,iOS,One item missing from my order and I still paid in full.
+R00251,2025-04-05,1,Android,"Promised 30 min, got it in 70. Never again."
+R00252,2025-03-04,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00253,2025-08-05,2,Android,App crashed on payment and I got charged twice.
+R00254,2025-08-05,1,iOS,Missing items again. Third time this month.
+R00255,2025-05-23,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00256,2025-05-18,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00257,2025-07-30,1,Android,Customer care closed my ticket without solving anything.
+R00258,2025-04-12,4,Android,"Nice offers and cashback, saves a lot of money."
+R00259,2025-12-18,4,iOS,"Great discounts on first order, loved the coupons!"
+R00260,2025-04-30,1,Android,"Promised 30 min, got it in 70. Never again."
+R00261,2025-08-17,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R00262,2025-08-29,1,Android,"Promised 30 min, got it in 70. Never again."
+R00263,2025-09-16,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00264,2025-04-01,5,Android,Love the choice of cuisines and clean app design.
+R00265,2025-06-27,1,iOS,"Order arrived 28 minutes late, food was cold and nobody told me."
+R00266,2025-06-05,5,Android,"Super fast delivery, hot food in 20 minutes."
+R00267,2025-04-14,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00268,2025-08-21,1,Android,"Promised 30 min, got it in 70. Never again."
+R00269,2025-06-06,1,Android,"Order arrived 39 minutes late, food was cold and nobody told me."
+R00270,2025-10-18,2,Android,So many extra charges! The menu price means nothing.
+R00271,2025-10-29,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00272,2025-04-23,1,Android,"Received the wrong dish, half the order was missing."
+R00273,2025-06-17,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00274,2025-03-05,1,Android,Missing items again. Third time this month.
+R00275,2025-05-06,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00276,2025-11-22,1,Android,Customer care closed my ticket without solving anything.
+R00277,2025-07-16,2,Android,"Promised 30 min, got it in 70. Never again."
+R00278,2025-10-15,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R00279,2025-04-26,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00280,2025-12-01,1,Android,Missing items again. Third time this month.
+R00281,2025-03-17,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00282,2025-05-31,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00283,2025-04-17,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00284,2025-12-01,5,Android,"Arrived before time, rider was polite. Very happy."
+R00285,2025-11-13,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00286,2025-09-12,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00287,2025-04-30,3,Android,Coupon would not apply and the app kept logging me out.
+R00288,2025-09-20,5,Android,"Nice offers and cashback, saves a lot of money."
+R00289,2025-10-05,3,Android,Fries were stale and the curry had leaked everywhere.
+R00290,2025-09-10,4,Android,"Nice offers and cashback, saves a lot of money."
+R00291,2025-03-05,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00292,2025-05-28,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00293,2025-03-26,2,Android,Missing items again. Third time this month.
+R00294,2025-04-10,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00295,2025-04-26,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00296,2025-06-18,2,iOS,One item missing from my order and I still paid in full.
+R00297,2025-12-10,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00298,2025-07-09,2,iOS,"Received the wrong dish, half the order was missing."
+R00299,2025-07-18,4,iOS,Best deals compared to other apps.
+R00300,2025-03-15,5,Android,"Arrived before time, rider was polite. Very happy."
+R00301,2025-04-01,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00302,2025-10-27,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00303,2025-10-07,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00304,2025-11-02,5,iOS,"Huge variety of restaurants, easy to find what I want."
+R00305,2025-09-04,5,Android,Quick and reliable. Tracking was accurate.
+R00306,2025-06-23,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00307,2025-04-18,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00308,2025-07-26,2,iOS,"Promised 30 min, got it in 70. Never again."
+R00309,2025-05-08,1,Android,"Order arrived 27 minutes late, food was cold and nobody told me."
+R00310,2025-11-08,1,Android,"Order arrived 51 minutes late, food was cold and nobody told me."
+R00311,2025-11-23,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00312,2025-12-25,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00313,2025-05-05,4,Android,Quick and reliable. Tracking was accurate.
+R00314,2025-09-26,5,iOS,"Arrived before time, rider was polite. Very happy."
+R00315,2025-10-16,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00316,2025-10-03,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00317,2025-10-30,2,Android,"Order arrived 49 minutes late, food was cold and nobody told me."
+R00318,2025-06-13,4,Android,"Huge variety of restaurants, easy to find what I want."
+R00319,2025-08-01,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R00320,2025-04-16,4,Android,"Great discounts on first order, loved the coupons!"
+R00321,2025-05-07,1,Android,So many extra charges! The menu price means nothing.
+R00322,2025-06-17,5,Android,"Nice offers and cashback, saves a lot of money."
+R00323,2025-08-15,5,Android,"Great discounts on first order, loved the coupons!"
+R00324,2025-06-17,2,iOS,So many extra charges! The menu price means nothing.
+R00325,2025-06-18,5,iOS,"Nice offers and cashback, saves a lot of money."
+R00326,2025-11-12,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00327,2025-09-19,2,Android,"Order arrived 62 minutes late, food was cold and nobody told me."
+R00328,2025-05-30,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R00329,2025-11-28,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00330,2025-05-14,1,Android,"Promised 30 min, got it in 70. Never again."
+R00331,2025-12-24,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00332,2025-11-12,2,Android,"Order arrived 49 minutes late, food was cold and nobody told me."
+R00333,2025-12-19,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R00334,2025-04-11,2,Android,So many extra charges! The menu price means nothing.
+R00335,2025-04-22,5,Android,Quick and reliable. Tracking was accurate.
+R00336,2025-07-06,4,Android,"Great discounts on first order, loved the coupons!"
+R00337,2025-10-08,3,iOS,App crashed on payment and I got charged twice.
+R00338,2025-03-31,2,iOS,"Promised 30 min, got it in 70. Never again."
+R00339,2025-05-06,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00340,2025-05-28,2,Android,Fries were stale and the curry had leaked everywhere.
+R00341,2025-05-22,2,iOS,So many extra charges! The menu price means nothing.
+R00342,2025-12-05,2,Android,Customer care closed my ticket without solving anything.
+R00343,2025-10-06,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00344,2025-12-15,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00345,2025-05-26,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00346,2025-04-20,2,Android,So many extra charges! The menu price means nothing.
+R00347,2025-09-30,2,iOS,"Order arrived 42 minutes late, food was cold and nobody told me."
+R00348,2025-12-11,4,Android,"Nice offers and cashback, saves a lot of money."
+R00349,2025-06-07,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00350,2025-03-28,5,Android,"Arrived before time, rider was polite. Very happy."
+R00351,2025-09-23,2,Android,So many extra charges! The menu price means nothing.
+R00352,2025-09-14,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00353,2025-03-29,1,Android,So many extra charges! The menu price means nothing.
+R00354,2025-10-01,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00355,2025-05-12,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00356,2025-10-08,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00357,2025-05-26,3,iOS,Fries were stale and the curry had leaked everywhere.
+R00358,2025-08-06,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00359,2025-11-09,2,Android,App crashed on payment and I got charged twice.
+R00360,2025-06-28,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00361,2025-04-05,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00362,2025-10-21,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00363,2025-12-04,1,Android,So many extra charges! The menu price means nothing.
+R00364,2025-09-12,3,Android,Fries were stale and the curry had leaked everywhere.
+R00365,2025-09-28,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00366,2025-04-01,5,Android,"Great discounts on first order, loved the coupons!"
+R00367,2025-08-28,1,Android,So many extra charges! The menu price means nothing.
+R00368,2025-08-05,2,Android,Fries were stale and the curry had leaked everywhere.
+R00369,2025-09-08,5,Android,"Arrived before time, rider was polite. Very happy."
+R00370,2025-04-11,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00371,2025-07-28,3,Android,Fries were stale and the curry had leaked everywhere.
+R00372,2025-05-06,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00373,2025-11-02,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00374,2025-03-05,1,Android,Missing items again. Third time this month.
+R00375,2025-09-12,2,Android,"Promised 30 min, got it in 70. Never again."
+R00376,2025-09-22,2,Android,"Promised 30 min, got it in 70. Never again."
+R00377,2025-07-05,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00378,2025-03-09,2,Android,Search is slow and the app freezes on my phone.
+R00379,2025-09-03,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00380,2025-03-05,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00381,2025-04-01,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00382,2025-11-16,2,Android,So many extra charges! The menu price means nothing.
+R00383,2025-06-21,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00384,2025-07-06,5,Android,"Great discounts on first order, loved the coupons!"
+R00385,2025-03-11,2,Android,App crashed on payment and I got charged twice.
+R00386,2025-05-07,1,Android,So many extra charges! The menu price means nothing.
+R00387,2025-08-18,1,Android,"Received the wrong dish, half the order was missing."
+R00388,2025-07-23,1,Android,"Order arrived 44 minutes late, food was cold and nobody told me."
+R00389,2025-12-04,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00390,2025-11-01,4,iOS,Best deals compared to other apps.
+R00391,2025-03-06,2,Android,Customer care closed my ticket without solving anything.
+R00392,2025-04-20,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00393,2025-12-20,4,Android,Quick and reliable. Tracking was accurate.
+R00394,2025-06-09,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00395,2025-08-01,2,Android,One item missing from my order and I still paid in full.
+R00396,2025-03-29,3,Android,Coupon would not apply and the app kept logging me out.
+R00397,2025-12-02,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00398,2025-06-18,2,Android,Missing items again. Third time this month.
+R00399,2025-09-28,5,Android,"Super fast delivery, hot food in 20 minutes."
+R00400,2025-09-22,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00401,2025-04-17,1,iOS,"Order arrived 57 minutes late, food was cold and nobody told me."
+R00402,2025-12-23,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00403,2025-07-16,2,Android,"Promised 30 min, got it in 70. Never again."
+R00404,2025-03-07,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00405,2025-11-15,1,Android,Missing items again. Third time this month.
+R00406,2025-04-28,5,Android,"Arrived before time, rider was polite. Very happy."
+R00407,2025-11-11,2,iOS,Customer care closed my ticket without solving anything.
+R00408,2025-03-30,1,Android,Customer care closed my ticket without solving anything.
+R00409,2025-06-09,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00410,2025-10-17,5,iOS,"Nice offers and cashback, saves a lot of money."
+R00411,2025-09-02,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00412,2025-12-03,1,Android,Missing items again. Third time this month.
+R00413,2025-06-06,4,Android,"Huge variety of restaurants, easy to find what I want."
+R00414,2025-12-07,4,iOS,Love the choice of cuisines and clean app design.
+R00415,2025-06-24,1,Android,"Order arrived 46 minutes late, food was cold and nobody told me."
+R00416,2025-12-25,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00417,2025-05-11,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00418,2025-04-15,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00419,2025-11-10,2,Android,Search is slow and the app freezes on my phone.
+R00420,2025-11-01,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R00421,2025-10-13,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00422,2025-06-29,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00423,2025-04-07,5,Android,"Nice offers and cashback, saves a lot of money."
+R00424,2025-09-05,5,iOS,"Huge variety of restaurants, easy to find what I want."
+R00425,2025-07-14,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00426,2025-04-21,2,iOS,So many extra charges! The menu price means nothing.
+R00427,2025-09-22,1,Android,One item missing from my order and I still paid in full.
+R00428,2025-11-19,4,iOS,Quick and reliable. Tracking was accurate.
+R00429,2025-03-11,2,Android,Fries were stale and the curry had leaked everywhere.
+R00430,2025-06-02,1,Android,One item missing from my order and I still paid in full.
+R00431,2025-05-31,2,Android,One item missing from my order and I still paid in full.
+R00432,2025-10-09,2,Android,Customer care closed my ticket without solving anything.
+R00433,2025-06-10,1,Android,So many extra charges! The menu price means nothing.
+R00434,2025-05-21,1,Android,So many extra charges! The menu price means nothing.
+R00435,2025-08-13,4,Android,"Nice offers and cashback, saves a lot of money."
+R00436,2025-03-25,4,Android,"Great discounts on first order, loved the coupons!"
+R00437,2025-07-01,2,Android,Search is slow and the app freezes on my phone.
+R00438,2025-04-30,3,Android,Coupon would not apply and the app kept logging me out.
+R00439,2025-12-18,2,Android,"Order arrived 20 minutes late, food was cold and nobody told me."
+R00440,2025-03-18,5,Android,"Arrived before time, rider was polite. Very happy."
+R00441,2025-03-02,1,Android,Missing items again. Third time this month.
+R00442,2025-11-06,3,iOS,Search is slow and the app freezes on my phone.
+R00443,2025-11-05,2,Android,Missing items again. Third time this month.
+R00444,2025-05-30,1,Android,"Received the wrong dish, half the order was missing."
+R00445,2025-04-29,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00446,2025-10-10,1,Android,"Order arrived 22 minutes late, food was cold and nobody told me."
+R00447,2025-04-12,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00448,2025-07-04,4,Android,"Arrived before time, rider was polite. Very happy."
+R00449,2025-08-03,5,Android,"Nice offers and cashback, saves a lot of money."
+R00450,2025-12-14,4,Android,"Huge variety of restaurants, easy to find what I want."
+R00451,2025-12-21,4,iOS,"Super fast delivery, hot food in 20 minutes."
+R00452,2025-05-05,2,Android,"Promised 30 min, got it in 70. Never again."
+R00453,2025-08-26,2,Android,"Received the wrong dish, half the order was missing."
+R00454,2025-03-02,1,iOS,One item missing from my order and I still paid in full.
+R00455,2025-12-23,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R00456,2025-10-29,2,iOS,Missing items again. Third time this month.
+R00457,2025-09-29,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00458,2025-03-08,2,iOS,Search is slow and the app freezes on my phone.
+R00459,2025-11-19,2,iOS,So many extra charges! The menu price means nothing.
+R00460,2025-03-19,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00461,2025-06-10,1,iOS,One item missing from my order and I still paid in full.
+R00462,2025-06-20,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00463,2025-05-28,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00464,2025-05-17,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00465,2025-07-01,1,Android,"Promised 30 min, got it in 70. Never again."
+R00466,2025-10-19,4,Android,"Huge variety of restaurants, easy to find what I want."
+R00467,2025-10-25,1,Android,So many extra charges! The menu price means nothing.
+R00468,2025-04-02,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00469,2025-09-26,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00470,2025-03-29,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00471,2025-04-07,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00472,2025-03-29,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00473,2025-12-05,3,iOS,App crashed on payment and I got charged twice.
+R00474,2025-12-14,2,Android,So many extra charges! The menu price means nothing.
+R00475,2025-04-02,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00476,2025-09-01,1,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00477,2025-05-21,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00478,2025-05-14,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00479,2025-10-18,3,Android,App crashed on payment and I got charged twice.
+R00480,2025-12-07,2,Android,"Order arrived 70 minutes late, food was cold and nobody told me."
+R00481,2025-03-07,2,Android,Missing items again. Third time this month.
+R00482,2025-10-31,4,Android,Love the choice of cuisines and clean app design.
+R00483,2025-07-14,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00484,2025-07-07,4,iOS,"Huge variety of restaurants, easy to find what I want."
+R00485,2025-04-17,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00486,2025-07-13,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00487,2025-06-05,4,Android,"Arrived before time, rider was polite. Very happy."
+R00488,2025-07-20,2,Android,Missing items again. Third time this month.
+R00489,2025-06-29,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00490,2025-04-08,5,Android,"Super fast delivery, hot food in 20 minutes."
+R00491,2025-08-29,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00492,2025-10-29,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00493,2025-08-02,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00494,2025-10-05,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00495,2025-08-28,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00496,2025-11-30,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00497,2025-08-26,2,Android,So many extra charges! The menu price means nothing.
+R00498,2025-10-15,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00499,2025-07-27,1,Android,One item missing from my order and I still paid in full.
+R00500,2025-12-16,4,Android,"Great discounts on first order, loved the coupons!"
+R00501,2025-06-07,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00502,2025-03-09,2,Android,"Order arrived 69 minutes late, food was cold and nobody told me."
+R00503,2025-07-16,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00504,2025-10-09,3,Android,Search is slow and the app freezes on my phone.
+R00505,2025-09-20,2,iOS,"Received the wrong dish, half the order was missing."
+R00506,2025-05-25,4,iOS,Quick and reliable. Tracking was accurate.
+R00507,2025-07-12,2,Android,Customer care closed my ticket without solving anything.
+R00508,2025-10-30,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00509,2025-05-31,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00510,2025-12-10,5,iOS,"Huge variety of restaurants, easy to find what I want."
+R00511,2025-10-27,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00512,2025-09-11,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00513,2025-04-03,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R00514,2025-07-19,5,Android,Best deals compared to other apps.
+R00515,2025-10-31,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00516,2025-06-01,1,Android,One item missing from my order and I still paid in full.
+R00517,2025-08-01,1,Android,"Promised 30 min, got it in 70. Never again."
+R00518,2025-11-11,4,Android,"Great discounts on first order, loved the coupons!"
+R00519,2025-08-03,5,Android,"Arrived before time, rider was polite. Very happy."
+R00520,2025-07-07,5,iOS,Quick and reliable. Tracking was accurate.
+R00521,2025-11-10,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00522,2025-06-10,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00523,2025-07-05,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00524,2025-10-22,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00525,2025-03-31,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00526,2025-11-04,4,Android,Best deals compared to other apps.
+R00527,2025-11-04,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00528,2025-05-23,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R00529,2025-04-27,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00530,2025-03-11,2,iOS,Fries were stale and the curry had leaked everywhere.
+R00531,2025-09-04,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00532,2025-06-26,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00533,2025-09-14,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00534,2025-08-10,1,Android,One item missing from my order and I still paid in full.
+R00535,2025-12-24,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00536,2025-11-14,4,iOS,"Arrived before time, rider was polite. Very happy."
+R00537,2025-11-10,2,Android,Fries were stale and the curry had leaked everywhere.
+R00538,2025-03-31,3,iOS,App crashed on payment and I got charged twice.
+R00539,2025-03-27,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00540,2025-11-15,3,Android,Fries were stale and the curry had leaked everywhere.
+R00541,2025-10-24,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00542,2025-06-21,2,Android,Missing items again. Third time this month.
+R00543,2025-11-14,2,Android,Missing items again. Third time this month.
+R00544,2025-08-14,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00545,2025-10-09,1,Android,"Order arrived 73 minutes late, food was cold and nobody told me."
+R00546,2025-07-25,1,iOS,Missing items again. Third time this month.
+R00547,2025-10-10,1,Android,"Order arrived 43 minutes late, food was cold and nobody told me."
+R00548,2025-06-04,1,iOS,Missing items again. Third time this month.
+R00549,2025-10-31,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00550,2025-04-07,3,Android,Coupon would not apply and the app kept logging me out.
+R00551,2025-05-17,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R00552,2025-04-21,2,Android,Customer care closed my ticket without solving anything.
+R00553,2025-07-02,2,Android,So many extra charges! The menu price means nothing.
+R00554,2025-06-22,1,Android,"Order arrived 23 minutes late, food was cold and nobody told me."
+R00555,2025-06-29,4,iOS,"Nice offers and cashback, saves a lot of money."
+R00556,2025-11-28,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00557,2025-11-08,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00558,2025-05-27,2,Android,"Order arrived 27 minutes late, food was cold and nobody told me."
+R00559,2025-04-20,2,Android,One item missing from my order and I still paid in full.
+R00560,2025-08-17,4,Android,"Great discounts on first order, loved the coupons!"
+R00561,2025-11-22,1,Android,Missing items again. Third time this month.
+R00562,2025-09-21,2,iOS,One item missing from my order and I still paid in full.
+R00563,2025-12-23,4,Android,"Arrived before time, rider was polite. Very happy."
+R00564,2025-11-22,1,iOS,Missing items again. Third time this month.
+R00565,2025-04-17,2,Android,"Received the wrong dish, half the order was missing."
+R00566,2025-03-11,1,Android,"Promised 30 min, got it in 70. Never again."
+R00567,2025-06-12,5,Android,"Nice offers and cashback, saves a lot of money."
+R00568,2025-05-29,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00569,2025-04-05,2,iOS,Missing items again. Third time this month.
+R00570,2025-09-02,1,iOS,One item missing from my order and I still paid in full.
+R00571,2025-03-11,1,Android,Missing items again. Third time this month.
+R00572,2025-03-26,2,Android,"Received the wrong dish, half the order was missing."
+R00573,2025-03-05,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00574,2025-11-17,3,iOS,App crashed on payment and I got charged twice.
+R00575,2025-08-27,1,Android,Missing items again. Third time this month.
+R00576,2025-05-27,1,iOS,So many extra charges! The menu price means nothing.
+R00577,2025-10-12,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00578,2025-10-10,1,Android,"Order arrived 59 minutes late, food was cold and nobody told me."
+R00579,2025-08-31,4,Android,"Huge variety of restaurants, easy to find what I want."
+R00580,2025-04-16,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00581,2025-11-22,4,iOS,Quick and reliable. Tracking was accurate.
+R00582,2025-04-17,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00583,2025-04-23,4,Android,Quick and reliable. Tracking was accurate.
+R00584,2025-11-06,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00585,2025-12-04,5,Android,Best deals compared to other apps.
+R00586,2025-07-25,2,Android,"Order arrived 35 minutes late, food was cold and nobody told me."
+R00587,2025-10-02,4,iOS,Love the choice of cuisines and clean app design.
+R00588,2025-10-23,3,Android,Fries were stale and the curry had leaked everywhere.
+R00589,2025-12-11,5,Android,"Arrived before time, rider was polite. Very happy."
+R00590,2025-12-17,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00591,2025-10-27,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00592,2025-12-03,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00593,2025-12-11,1,iOS,"Order arrived 44 minutes late, food was cold and nobody told me."
+R00594,2025-08-17,2,Android,"Promised 30 min, got it in 70. Never again."
+R00595,2025-03-24,2,iOS,"Order arrived 51 minutes late, food was cold and nobody told me."
+R00596,2025-04-08,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00597,2025-04-23,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00598,2025-08-31,5,iOS,Love the choice of cuisines and clean app design.
+R00599,2025-10-06,2,Android,"Received the wrong dish, half the order was missing."
+R00600,2025-05-29,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00601,2025-11-16,5,Android,"Great discounts on first order, loved the coupons!"
+R00602,2025-03-07,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00603,2025-04-19,2,iOS,"Order arrived 47 minutes late, food was cold and nobody told me."
+R00604,2025-07-10,2,Android,Customer care closed my ticket without solving anything.
+R00605,2025-09-17,4,iOS,Quick and reliable. Tracking was accurate.
+R00606,2025-11-16,4,iOS,"Nice offers and cashback, saves a lot of money."
+R00607,2025-08-02,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00608,2025-03-31,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R00609,2025-05-24,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00610,2025-12-10,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00611,2025-10-10,5,Android,"Super fast delivery, hot food in 20 minutes."
+R00612,2025-12-17,4,Android,"Nice offers and cashback, saves a lot of money."
+R00613,2025-09-22,2,Android,"Order arrived 24 minutes late, food was cold and nobody told me."
+R00614,2025-07-30,1,Android,One item missing from my order and I still paid in full.
+R00615,2025-04-22,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00616,2025-11-27,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00617,2025-07-26,2,Android,"Promised 30 min, got it in 70. Never again."
+R00618,2025-07-12,1,Android,One item missing from my order and I still paid in full.
+R00619,2025-12-11,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00620,2025-08-16,1,Android,Missing items again. Third time this month.
+R00621,2025-04-05,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00622,2025-08-20,1,Android,So many extra charges! The menu price means nothing.
+R00623,2025-06-11,1,Android,"Promised 30 min, got it in 70. Never again."
+R00624,2025-03-12,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00625,2025-05-04,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00626,2025-05-02,2,Android,"Order arrived 22 minutes late, food was cold and nobody told me."
+R00627,2025-06-27,4,Android,Best deals compared to other apps.
+R00628,2025-08-19,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00629,2025-10-06,4,Android,"Arrived before time, rider was polite. Very happy."
+R00630,2025-05-28,5,Android,"Arrived before time, rider was polite. Very happy."
+R00631,2025-05-30,1,Android,Customer care closed my ticket without solving anything.
+R00632,2025-10-04,4,Android,"Great discounts on first order, loved the coupons!"
+R00633,2025-07-16,3,Android,App crashed on payment and I got charged twice.
+R00634,2025-07-18,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00635,2025-10-06,5,iOS,"Arrived before time, rider was polite. Very happy."
+R00636,2025-04-27,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00637,2025-11-23,5,Android,"Huge variety of restaurants, easy to find what I want."
+R00638,2025-07-03,5,Android,Best deals compared to other apps.
+R00639,2025-07-09,2,iOS,App crashed on payment and I got charged twice.
+R00640,2025-09-24,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00641,2025-05-07,1,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00642,2025-09-18,4,Android,Best deals compared to other apps.
+R00643,2025-06-14,1,Android,"Received the wrong dish, half the order was missing."
+R00644,2025-12-24,1,Android,Customer care closed my ticket without solving anything.
+R00645,2025-09-04,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R00646,2025-04-05,2,iOS,"Order arrived 23 minutes late, food was cold and nobody told me."
+R00647,2025-09-18,3,Android,Fries were stale and the curry had leaked everywhere.
+R00648,2025-07-30,2,Android,Fries were stale and the curry had leaked everywhere.
+R00649,2025-10-29,1,iOS,Missing items again. Third time this month.
+R00650,2025-03-15,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00651,2025-06-01,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00652,2025-11-14,2,Android,So many extra charges! The menu price means nothing.
+R00653,2025-08-30,2,Android,Coupon would not apply and the app kept logging me out.
+R00654,2025-03-25,2,Android,"Order arrived 50 minutes late, food was cold and nobody told me."
+R00655,2025-07-04,1,Android,"Promised 30 min, got it in 70. Never again."
+R00656,2025-06-14,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00657,2025-03-25,1,Android,"Promised 30 min, got it in 70. Never again."
+R00658,2025-06-30,2,Android,Fries were stale and the curry had leaked everywhere.
+R00659,2025-03-04,1,Android,"Order arrived 74 minutes late, food was cold and nobody told me."
+R00660,2025-07-23,5,Android,Best deals compared to other apps.
+R00661,2025-04-10,2,Android,Coupon would not apply and the app kept logging me out.
+R00662,2025-12-09,4,Android,Best deals compared to other apps.
+R00663,2025-03-28,2,Android,Customer care closed my ticket without solving anything.
+R00664,2025-03-13,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R00665,2025-08-26,2,iOS,"Promised 30 min, got it in 70. Never again."
+R00666,2025-11-26,2,iOS,So many extra charges! The menu price means nothing.
+R00667,2025-04-02,2,Android,"Promised 30 min, got it in 70. Never again."
+R00668,2025-07-12,2,iOS,App crashed on payment and I got charged twice.
+R00669,2025-10-20,1,iOS,One item missing from my order and I still paid in full.
+R00670,2025-03-04,1,iOS,So many extra charges! The menu price means nothing.
+R00671,2025-11-11,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00672,2025-08-16,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00673,2025-12-07,2,Android,Search is slow and the app freezes on my phone.
+R00674,2025-10-29,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00675,2025-05-12,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00676,2025-08-16,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00677,2025-03-23,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00678,2025-12-19,5,iOS,"Huge variety of restaurants, easy to find what I want."
+R00679,2025-09-16,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00680,2025-11-04,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00681,2025-07-26,1,Android,"Order arrived 55 minutes late, food was cold and nobody told me."
+R00682,2025-07-04,2,Android,Fries were stale and the curry had leaked everywhere.
+R00683,2025-05-09,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00684,2025-06-30,5,Android,"Huge variety of restaurants, easy to find what I want."
+R00685,2025-03-31,2,iOS,"Order arrived 26 minutes late, food was cold and nobody told me."
+R00686,2025-05-31,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00687,2025-12-17,4,Android,"Great discounts on first order, loved the coupons!"
+R00688,2025-09-06,1,Android,Missing items again. Third time this month.
+R00689,2025-06-17,5,Android,Love the choice of cuisines and clean app design.
+R00690,2025-05-14,1,Android,Missing items again. Third time this month.
+R00691,2025-04-19,2,Android,Fries were stale and the curry had leaked everywhere.
+R00692,2025-10-20,1,Android,"Order arrived 73 minutes late, food was cold and nobody told me."
+R00693,2025-06-20,2,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00694,2025-06-02,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00695,2025-05-02,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00696,2025-11-14,4,Android,Best deals compared to other apps.
+R00697,2025-11-06,2,Android,"Promised 30 min, got it in 70. Never again."
+R00698,2025-04-06,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00699,2025-07-08,1,iOS,One item missing from my order and I still paid in full.
+R00700,2025-11-01,1,iOS,One item missing from my order and I still paid in full.
+R00701,2025-03-21,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00702,2025-12-20,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00703,2025-11-02,4,iOS,Love the choice of cuisines and clean app design.
+R00704,2025-07-06,1,Android,"Order arrived 73 minutes late, food was cold and nobody told me."
+R00705,2025-10-25,2,Android,"Promised 30 min, got it in 70. Never again."
+R00706,2025-12-16,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00707,2025-07-16,1,Android,"Order arrived 62 minutes late, food was cold and nobody told me."
+R00708,2025-04-10,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00709,2025-05-28,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00710,2025-03-04,2,Android,Missing items again. Third time this month.
+R00711,2025-08-17,2,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00712,2025-07-08,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00713,2025-07-17,2,Android,So many extra charges! The menu price means nothing.
+R00714,2025-03-10,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00715,2025-11-25,5,Android,Best deals compared to other apps.
+R00716,2025-11-10,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00717,2025-08-29,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00718,2025-04-26,2,Android,"Order arrived 61 minutes late, food was cold and nobody told me."
+R00719,2025-07-13,2,Android,"Order arrived 70 minutes late, food was cold and nobody told me."
+R00720,2025-08-15,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00721,2025-07-08,1,iOS,"Order arrived 59 minutes late, food was cold and nobody told me."
+R00722,2025-12-08,2,Android,So many extra charges! The menu price means nothing.
+R00723,2025-08-12,2,Android,Fries were stale and the curry had leaked everywhere.
+R00724,2025-07-26,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00725,2025-08-07,5,Android,"Great discounts on first order, loved the coupons!"
+R00726,2025-04-08,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00727,2025-08-24,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00728,2025-09-23,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00729,2025-10-08,1,Android,Customer care closed my ticket without solving anything.
+R00730,2025-05-28,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00731,2025-06-26,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00732,2025-07-18,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00733,2025-04-23,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00734,2025-06-09,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00735,2025-08-10,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00736,2025-08-14,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00737,2025-10-19,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00738,2025-05-30,1,Android,"Promised 30 min, got it in 70. Never again."
+R00739,2025-08-21,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00740,2025-11-28,2,iOS,"Order arrived 44 minutes late, food was cold and nobody told me."
+R00741,2025-09-09,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00742,2025-11-29,2,Android,Customer care closed my ticket without solving anything.
+R00743,2025-03-25,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00744,2025-10-25,3,Android,Search is slow and the app freezes on my phone.
+R00745,2025-03-15,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00746,2025-03-02,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00747,2025-08-23,2,Android,Search is slow and the app freezes on my phone.
+R00748,2025-04-06,2,Android,"Received the wrong dish, half the order was missing."
+R00749,2025-08-08,2,Android,"Promised 30 min, got it in 70. Never again."
+R00750,2025-07-15,2,Android,"Order arrived 57 minutes late, food was cold and nobody told me."
+R00751,2025-05-04,4,Android,"Arrived before time, rider was polite. Very happy."
+R00752,2025-11-22,5,Android,"Arrived before time, rider was polite. Very happy."
+R00753,2025-03-01,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00754,2025-04-06,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00755,2025-04-26,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00756,2025-12-14,5,Android,"Nice offers and cashback, saves a lot of money."
+R00757,2025-09-13,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00758,2025-06-18,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00759,2025-05-17,3,Android,Coupon would not apply and the app kept logging me out.
+R00760,2025-11-21,2,Android,"Order arrived 70 minutes late, food was cold and nobody told me."
+R00761,2025-08-01,3,Android,Coupon would not apply and the app kept logging me out.
+R00762,2025-05-22,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00763,2025-03-21,4,iOS,"Super fast delivery, hot food in 20 minutes."
+R00764,2025-05-29,5,Android,"Super fast delivery, hot food in 20 minutes."
+R00765,2025-12-17,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00766,2025-05-25,1,iOS,"Received the wrong dish, half the order was missing."
+R00767,2025-12-11,2,Android,Fries were stale and the curry had leaked everywhere.
+R00768,2025-05-26,2,Android,One item missing from my order and I still paid in full.
+R00769,2025-05-09,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00770,2025-05-11,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00771,2025-06-22,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00772,2025-09-18,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R00773,2025-06-27,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00774,2025-08-27,5,iOS,"Great discounts on first order, loved the coupons!"
+R00775,2025-09-19,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00776,2025-11-08,2,Android,Coupon would not apply and the app kept logging me out.
+R00777,2025-05-16,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00778,2025-09-14,1,iOS,One item missing from my order and I still paid in full.
+R00779,2025-05-07,1,iOS,"Order arrived 34 minutes late, food was cold and nobody told me."
+R00780,2025-10-25,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00781,2025-03-13,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00782,2025-08-31,2,Android,So many extra charges! The menu price means nothing.
+R00783,2025-05-27,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00784,2025-09-12,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00785,2025-09-13,4,iOS,Best deals compared to other apps.
+R00786,2025-03-08,2,Android,Search is slow and the app freezes on my phone.
+R00787,2025-08-13,2,Android,Coupon would not apply and the app kept logging me out.
+R00788,2025-08-19,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00789,2025-08-31,1,iOS,One item missing from my order and I still paid in full.
+R00790,2025-10-21,2,Android,"Order arrived 38 minutes late, food was cold and nobody told me."
+R00791,2025-10-16,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00792,2025-05-26,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00793,2025-12-04,5,iOS,Best deals compared to other apps.
+R00794,2025-10-18,2,Android,App crashed on payment and I got charged twice.
+R00795,2025-09-24,2,Android,"Order arrived 55 minutes late, food was cold and nobody told me."
+R00796,2025-08-07,3,iOS,Fries were stale and the curry had leaked everywhere.
+R00797,2025-07-28,2,Android,"Promised 30 min, got it in 70. Never again."
+R00798,2025-03-30,1,Android,"Order arrived 36 minutes late, food was cold and nobody told me."
+R00799,2025-06-07,5,Android,"Nice offers and cashback, saves a lot of money."
+R00800,2025-12-02,2,Android,One item missing from my order and I still paid in full.
+R00801,2025-04-03,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00802,2025-11-17,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00803,2025-06-19,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00804,2025-08-05,4,Android,Quick and reliable. Tracking was accurate.
+R00805,2025-11-18,2,iOS,App crashed on payment and I got charged twice.
+R00806,2025-07-24,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00807,2025-06-22,2,iOS,App crashed on payment and I got charged twice.
+R00808,2025-06-09,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00809,2025-09-11,1,Android,Customer care closed my ticket without solving anything.
+R00810,2025-07-25,5,Android,Quick and reliable. Tracking was accurate.
+R00811,2025-12-19,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00812,2025-10-09,1,Android,"Promised 30 min, got it in 70. Never again."
+R00813,2025-12-10,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00814,2025-09-20,5,Android,"Nice offers and cashback, saves a lot of money."
+R00815,2025-06-16,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00816,2025-07-27,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00817,2025-06-11,1,Android,One item missing from my order and I still paid in full.
+R00818,2025-04-16,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00819,2025-10-31,2,Android,One item missing from my order and I still paid in full.
+R00820,2025-07-20,5,iOS,Love the choice of cuisines and clean app design.
+R00821,2025-08-19,1,iOS,So many extra charges! The menu price means nothing.
+R00822,2025-10-19,1,Android,"Order arrived 33 minutes late, food was cold and nobody told me."
+R00823,2025-09-25,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00824,2025-11-09,5,Android,"Arrived before time, rider was polite. Very happy."
+R00825,2025-03-20,4,iOS,Best deals compared to other apps.
+R00826,2025-10-05,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00827,2025-03-25,2,Android,"Order arrived 34 minutes late, food was cold and nobody told me."
+R00828,2025-04-25,4,Android,"Nice offers and cashback, saves a lot of money."
+R00829,2025-04-05,1,iOS,"Order arrived 61 minutes late, food was cold and nobody told me."
+R00830,2025-10-06,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00831,2025-06-14,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00832,2025-09-28,2,Android,"Order arrived 25 minutes late, food was cold and nobody told me."
+R00833,2025-05-04,5,Android,"Arrived before time, rider was polite. Very happy."
+R00834,2025-03-28,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00835,2025-06-14,1,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00836,2025-07-11,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00837,2025-08-19,1,iOS,Missing items again. Third time this month.
+R00838,2025-08-30,1,Android,One item missing from my order and I still paid in full.
+R00839,2025-07-22,4,Android,Love the choice of cuisines and clean app design.
+R00840,2025-03-11,2,Android,"Order arrived 51 minutes late, food was cold and nobody told me."
+R00841,2025-11-26,1,Android,"Received the wrong dish, half the order was missing."
+R00842,2025-06-19,3,Android,Fries were stale and the curry had leaked everywhere.
+R00843,2025-06-09,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00844,2025-03-01,2,Android,"Promised 30 min, got it in 70. Never again."
+R00845,2025-03-13,3,Android,Fries were stale and the curry had leaked everywhere.
+R00846,2025-07-20,5,Android,"Great discounts on first order, loved the coupons!"
+R00847,2025-12-14,2,Android,"Promised 30 min, got it in 70. Never again."
+R00848,2025-04-03,2,iOS,App crashed on payment and I got charged twice.
+R00849,2025-09-29,3,Android,App crashed on payment and I got charged twice.
+R00850,2025-10-30,4,Android,Best deals compared to other apps.
+R00851,2025-10-05,5,Android,Quick and reliable. Tracking was accurate.
+R00852,2025-11-22,5,Android,Best deals compared to other apps.
+R00853,2025-11-30,3,Android,Search is slow and the app freezes on my phone.
+R00854,2025-08-07,2,Android,So many extra charges! The menu price means nothing.
+R00855,2025-06-09,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R00856,2025-11-15,2,Android,"Order arrived 37 minutes late, food was cold and nobody told me."
+R00857,2025-10-27,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00858,2025-05-07,2,Android,"Order arrived 48 minutes late, food was cold and nobody told me."
+R00859,2025-11-15,4,Android,"Great discounts on first order, loved the coupons!"
+R00860,2025-11-03,1,Android,"Promised 30 min, got it in 70. Never again."
+R00861,2025-06-14,2,iOS,Customer care closed my ticket without solving anything.
+R00862,2025-11-17,5,Android,"Super fast delivery, hot food in 20 minutes."
+R00863,2025-07-07,3,Android,Fries were stale and the curry had leaked everywhere.
+R00864,2025-06-13,3,iOS,Search is slow and the app freezes on my phone.
+R00865,2025-10-08,2,iOS,"Order arrived 43 minutes late, food was cold and nobody told me."
+R00866,2025-03-02,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R00867,2025-10-18,2,iOS,"Order arrived 42 minutes late, food was cold and nobody told me."
+R00868,2025-03-20,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00869,2025-09-14,5,iOS,Quick and reliable. Tracking was accurate.
+R00870,2025-04-12,5,Android,"Arrived before time, rider was polite. Very happy."
+R00871,2025-10-14,2,Android,Coupon would not apply and the app kept logging me out.
+R00872,2025-12-18,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00873,2025-05-16,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00874,2025-04-26,5,Android,Quick and reliable. Tracking was accurate.
+R00875,2025-07-21,2,Android,Coupon would not apply and the app kept logging me out.
+R00876,2025-06-13,4,Android,Love the choice of cuisines and clean app design.
+R00877,2025-11-02,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00878,2025-08-28,3,Android,Fries were stale and the curry had leaked everywhere.
+R00879,2025-03-22,2,Android,Customer care closed my ticket without solving anything.
+R00880,2025-03-14,3,Android,Search is slow and the app freezes on my phone.
+R00881,2025-08-18,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00882,2025-05-16,1,Android,So many extra charges! The menu price means nothing.
+R00883,2025-03-09,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00884,2025-11-30,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00885,2025-10-18,4,iOS,"Arrived before time, rider was polite. Very happy."
+R00886,2025-09-17,3,iOS,Fries were stale and the curry had leaked everywhere.
+R00887,2025-10-18,5,iOS,"Huge variety of restaurants, easy to find what I want."
+R00888,2025-05-25,2,iOS,Fries were stale and the curry had leaked everywhere.
+R00889,2025-04-30,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R00890,2025-12-12,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00891,2025-09-28,2,Android,Fries were stale and the curry had leaked everywhere.
+R00892,2025-06-28,1,iOS,One item missing from my order and I still paid in full.
+R00893,2025-06-14,2,Android,Missing items again. Third time this month.
+R00894,2025-09-07,5,Android,"Nice offers and cashback, saves a lot of money."
+R00895,2025-09-27,4,Android,"Great discounts on first order, loved the coupons!"
+R00896,2025-04-11,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00897,2025-03-25,4,Android,Best deals compared to other apps.
+R00898,2025-04-14,2,Android,Customer care closed my ticket without solving anything.
+R00899,2025-04-27,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00900,2025-03-21,5,Android,"Huge variety of restaurants, easy to find what I want."
+R00901,2025-05-18,1,Android,One item missing from my order and I still paid in full.
+R00902,2025-06-30,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00903,2025-04-19,1,Android,"Order arrived 39 minutes late, food was cold and nobody told me."
+R00904,2025-08-08,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00905,2025-04-08,4,iOS,"Arrived before time, rider was polite. Very happy."
+R00906,2025-04-21,3,Android,App crashed on payment and I got charged twice.
+R00907,2025-07-14,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00908,2025-10-20,1,Android,Customer care closed my ticket without solving anything.
+R00909,2025-12-13,5,Android,"Huge variety of restaurants, easy to find what I want."
+R00910,2025-06-14,2,Android,Fries were stale and the curry had leaked everywhere.
+R00911,2025-08-15,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R00912,2025-04-25,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00913,2025-04-19,2,Android,"Order arrived 34 minutes late, food was cold and nobody told me."
+R00914,2025-04-04,4,iOS,"Super fast delivery, hot food in 20 minutes."
+R00915,2025-06-09,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R00916,2025-08-12,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00917,2025-05-26,4,Android,"Super fast delivery, hot food in 20 minutes."
+R00918,2025-05-08,1,Android,Customer care closed my ticket without solving anything.
+R00919,2025-03-20,1,Android,So many extra charges! The menu price means nothing.
+R00920,2025-10-23,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00921,2025-10-05,3,Android,Search is slow and the app freezes on my phone.
+R00922,2025-11-23,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00923,2025-12-24,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00924,2025-11-13,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00925,2025-05-10,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00926,2025-04-21,5,Android,Quick and reliable. Tracking was accurate.
+R00927,2025-05-16,2,iOS,"Received the wrong dish, half the order was missing."
+R00928,2025-08-22,4,Android,"Nice offers and cashback, saves a lot of money."
+R00929,2025-09-29,2,iOS,"Promised 30 min, got it in 70. Never again."
+R00930,2025-10-04,2,iOS,Fries were stale and the curry had leaked everywhere.
+R00931,2025-04-24,5,Android,"Huge variety of restaurants, easy to find what I want."
+R00932,2025-03-17,3,Android,"Food arrived cold and soggy, packaging was poor."
+R00933,2025-08-18,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00934,2025-08-14,1,Android,"Promised 30 min, got it in 70. Never again."
+R00935,2025-11-26,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00936,2025-07-29,2,Android,"Received the wrong dish, half the order was missing."
+R00937,2025-09-07,3,Android,Search is slow and the app freezes on my phone.
+R00938,2025-11-22,4,iOS,"Nice offers and cashback, saves a lot of money."
+R00939,2025-04-09,2,Android,Coupon would not apply and the app kept logging me out.
+R00940,2025-10-30,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00941,2025-03-17,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00942,2025-09-25,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00943,2025-08-13,2,Android,One item missing from my order and I still paid in full.
+R00944,2025-08-25,2,Android,"Promised 30 min, got it in 70. Never again."
+R00945,2025-08-25,1,Android,"Order arrived 38 minutes late, food was cold and nobody told me."
+R00946,2025-07-31,1,Android,"Promised 30 min, got it in 70. Never again."
+R00947,2025-08-12,3,Android,Fries were stale and the curry had leaked everywhere.
+R00948,2025-12-12,5,Android,"Great discounts on first order, loved the coupons!"
+R00949,2025-07-15,2,Android,"Order arrived 42 minutes late, food was cold and nobody told me."
+R00950,2025-09-16,2,Android,So many extra charges! The menu price means nothing.
+R00951,2025-06-30,2,Android,"Received the wrong dish, half the order was missing."
+R00952,2025-07-17,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00953,2025-11-07,1,Android,"Promised 30 min, got it in 70. Never again."
+R00954,2025-07-11,4,Android,Quick and reliable. Tracking was accurate.
+R00955,2025-09-23,1,Android,Customer care closed my ticket without solving anything.
+R00956,2025-11-09,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00957,2025-09-03,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00958,2025-03-23,1,Android,"Order arrived 36 minutes late, food was cold and nobody told me."
+R00959,2025-10-03,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00960,2025-06-06,1,iOS,"Order arrived 61 minutes late, food was cold and nobody told me."
+R00961,2025-07-09,2,Android,Coupon would not apply and the app kept logging me out.
+R00962,2025-05-18,1,iOS,"Order arrived 57 minutes late, food was cold and nobody told me."
+R00963,2025-06-05,2,Android,"Promised 30 min, got it in 70. Never again."
+R00964,2025-04-16,2,Android,Missing items again. Third time this month.
+R00965,2025-09-17,2,Android,"Promised 30 min, got it in 70. Never again."
+R00966,2025-10-10,4,Android,"Nice offers and cashback, saves a lot of money."
+R00967,2025-10-14,2,Android,"Food arrived cold and soggy, packaging was poor."
+R00968,2025-03-26,2,Android,One item missing from my order and I still paid in full.
+R00969,2025-04-02,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R00970,2025-12-11,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R00971,2025-03-19,5,Android,Best deals compared to other apps.
+R00972,2025-08-15,1,Android,"Order arrived 59 minutes late, food was cold and nobody told me."
+R00973,2025-12-06,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R00974,2025-07-07,4,iOS,"Great discounts on first order, loved the coupons!"
+R00975,2025-06-19,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00976,2025-12-23,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R00977,2025-09-05,2,Android,Search is slow and the app freezes on my phone.
+R00978,2025-04-11,2,Android,Missing items again. Third time this month.
+R00979,2025-04-06,1,Android,"Order arrived 62 minutes late, food was cold and nobody told me."
+R00980,2025-07-16,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R00981,2025-03-14,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R00982,2025-07-29,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R00983,2025-03-15,1,iOS,Missing items again. Third time this month.
+R00984,2025-11-19,2,Android,One item missing from my order and I still paid in full.
+R00985,2025-09-13,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R00986,2025-05-10,1,Android,So many extra charges! The menu price means nothing.
+R00987,2025-09-13,4,iOS,"Great discounts on first order, loved the coupons!"
+R00988,2025-07-24,1,Android,"Received the wrong dish, half the order was missing."
+R00989,2025-10-03,1,Android,Missing items again. Third time this month.
+R00990,2025-08-19,1,Android,Customer care closed my ticket without solving anything.
+R00991,2025-10-27,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00992,2025-08-11,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R00993,2025-07-06,4,Android,"Huge variety of restaurants, easy to find what I want."
+R00994,2025-06-01,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R00995,2025-10-05,1,iOS,"Promised 30 min, got it in 70. Never again."
+R00996,2025-06-09,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R00997,2025-08-10,5,Android,"Arrived before time, rider was polite. Very happy."
+R00998,2025-04-23,2,Android,Fries were stale and the curry had leaked everywhere.
+R00999,2025-10-18,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01000,2025-03-13,5,Android,Love the choice of cuisines and clean app design.
+R01001,2025-05-30,2,Android,App crashed on payment and I got charged twice.
+R01002,2025-04-06,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01003,2025-10-23,2,Android,So many extra charges! The menu price means nothing.
+R01004,2025-11-11,1,Android,"Received the wrong dish, half the order was missing."
+R01005,2025-11-25,2,Android,So many extra charges! The menu price means nothing.
+R01006,2025-11-08,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R01007,2025-06-30,3,Android,Search is slow and the app freezes on my phone.
+R01008,2025-08-18,1,Android,"Promised 30 min, got it in 70. Never again."
+R01009,2025-07-19,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01010,2025-04-19,5,iOS,"Great discounts on first order, loved the coupons!"
+R01011,2025-06-05,4,Android,"Nice offers and cashback, saves a lot of money."
+R01012,2025-04-30,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01013,2025-11-25,4,Android,Love the choice of cuisines and clean app design.
+R01014,2025-05-12,5,Android,Quick and reliable. Tracking was accurate.
+R01015,2025-07-29,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01016,2025-04-06,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01017,2025-08-05,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R01018,2025-10-13,1,Android,One item missing from my order and I still paid in full.
+R01019,2025-09-26,4,iOS,"Super fast delivery, hot food in 20 minutes."
+R01020,2025-12-24,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01021,2025-08-10,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R01022,2025-07-30,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01023,2025-12-03,5,Android,"Huge variety of restaurants, easy to find what I want."
+R01024,2025-11-09,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01025,2025-09-15,5,Android,"Nice offers and cashback, saves a lot of money."
+R01026,2025-07-23,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01027,2025-09-26,5,Android,"Arrived before time, rider was polite. Very happy."
+R01028,2025-07-27,2,iOS,So many extra charges! The menu price means nothing.
+R01029,2025-03-12,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01030,2025-10-05,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01031,2025-03-24,3,iOS,Fries were stale and the curry had leaked everywhere.
+R01032,2025-05-16,3,Android,Fries were stale and the curry had leaked everywhere.
+R01033,2025-06-27,4,Android,Love the choice of cuisines and clean app design.
+R01034,2025-07-18,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01035,2025-05-19,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01036,2025-10-08,1,Android,"Received the wrong dish, half the order was missing."
+R01037,2025-06-27,5,iOS,Quick and reliable. Tracking was accurate.
+R01038,2025-08-05,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01039,2025-12-07,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01040,2025-12-19,3,Android,Search is slow and the app freezes on my phone.
+R01041,2025-12-12,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01042,2025-03-04,2,Android,"Promised 30 min, got it in 70. Never again."
+R01043,2025-03-19,1,Android,"Order arrived 57 minutes late, food was cold and nobody told me."
+R01044,2025-03-09,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01045,2025-05-31,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01046,2025-04-05,5,Android,"Arrived before time, rider was polite. Very happy."
+R01047,2025-05-03,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01048,2025-10-30,2,Android,"Promised 30 min, got it in 70. Never again."
+R01049,2025-07-03,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01050,2025-05-25,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01051,2025-11-25,5,Android,"Nice offers and cashback, saves a lot of money."
+R01052,2025-12-09,2,Android,One item missing from my order and I still paid in full.
+R01053,2025-06-07,5,Android,Quick and reliable. Tracking was accurate.
+R01054,2025-11-08,1,Android,Missing items again. Third time this month.
+R01055,2025-07-09,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01056,2025-10-21,2,Android,One item missing from my order and I still paid in full.
+R01057,2025-09-24,1,Android,"Promised 30 min, got it in 70. Never again."
+R01058,2025-05-19,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01059,2025-05-26,3,iOS,Fries were stale and the curry had leaked everywhere.
+R01060,2025-03-04,3,Android,Coupon would not apply and the app kept logging me out.
+R01061,2025-11-28,5,Android,Love the choice of cuisines and clean app design.
+R01062,2025-11-15,1,Android,"Order arrived 29 minutes late, food was cold and nobody told me."
+R01063,2025-06-26,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01064,2025-12-10,2,iOS,"Received the wrong dish, half the order was missing."
+R01065,2025-07-08,2,iOS,"Received the wrong dish, half the order was missing."
+R01066,2025-10-15,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01067,2025-06-10,3,Android,Fries were stale and the curry had leaked everywhere.
+R01068,2025-04-21,1,Android,Customer care closed my ticket without solving anything.
+R01069,2025-10-15,2,Android,"Promised 30 min, got it in 70. Never again."
+R01070,2025-07-20,2,Android,"Order arrived 60 minutes late, food was cold and nobody told me."
+R01071,2025-05-07,2,Android,"Received the wrong dish, half the order was missing."
+R01072,2025-07-29,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01073,2025-03-24,2,Android,So many extra charges! The menu price means nothing.
+R01074,2025-06-14,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01075,2025-10-29,1,Android,"Order arrived 27 minutes late, food was cold and nobody told me."
+R01076,2025-10-13,2,iOS,Coupon would not apply and the app kept logging me out.
+R01077,2025-03-14,1,Android,"Received the wrong dish, half the order was missing."
+R01078,2025-07-24,1,iOS,So many extra charges! The menu price means nothing.
+R01079,2025-10-30,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01080,2025-08-13,2,iOS,One item missing from my order and I still paid in full.
+R01081,2025-12-10,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01082,2025-08-13,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01083,2025-10-21,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01084,2025-11-07,2,iOS,Coupon would not apply and the app kept logging me out.
+R01085,2025-06-14,4,Android,"Huge variety of restaurants, easy to find what I want."
+R01086,2025-05-02,1,Android,"Order arrived 71 minutes late, food was cold and nobody told me."
+R01087,2025-03-10,1,Android,"Received the wrong dish, half the order was missing."
+R01088,2025-08-19,1,iOS,"Received the wrong dish, half the order was missing."
+R01089,2025-07-02,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01090,2025-11-12,2,Android,"Promised 30 min, got it in 70. Never again."
+R01091,2025-10-17,5,Android,Quick and reliable. Tracking was accurate.
+R01092,2025-06-04,1,Android,"Promised 30 min, got it in 70. Never again."
+R01093,2025-05-26,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01094,2025-04-11,4,Android,"Great discounts on first order, loved the coupons!"
+R01095,2025-09-14,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01096,2025-09-19,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01097,2025-11-12,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01098,2025-11-13,5,iOS,Quick and reliable. Tracking was accurate.
+R01099,2025-07-09,5,Android,"Nice offers and cashback, saves a lot of money."
+R01100,2025-03-14,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01101,2025-10-08,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01102,2025-11-30,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01103,2025-04-05,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01104,2025-11-12,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01105,2025-09-17,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01106,2025-12-03,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01107,2025-12-04,2,Android,One item missing from my order and I still paid in full.
+R01108,2025-05-22,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01109,2025-12-14,2,iOS,"Received the wrong dish, half the order was missing."
+R01110,2025-08-16,2,Android,"Order arrived 45 minutes late, food was cold and nobody told me."
+R01111,2025-09-05,1,iOS,Missing items again. Third time this month.
+R01112,2025-09-04,2,Android,"Promised 30 min, got it in 70. Never again."
+R01113,2025-12-20,2,iOS,App crashed on payment and I got charged twice.
+R01114,2025-08-19,4,iOS,"Arrived before time, rider was polite. Very happy."
+R01115,2025-12-15,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01116,2025-05-12,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01117,2025-09-24,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01118,2025-11-05,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R01119,2025-06-30,5,Android,"Nice offers and cashback, saves a lot of money."
+R01120,2025-07-03,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01121,2025-08-04,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01122,2025-08-20,1,Android,Missing items again. Third time this month.
+R01123,2025-10-02,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R01124,2025-03-05,1,Android,So many extra charges! The menu price means nothing.
+R01125,2025-10-28,4,Android,Best deals compared to other apps.
+R01126,2025-10-17,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01127,2025-04-04,5,iOS,"Arrived before time, rider was polite. Very happy."
+R01128,2025-03-03,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01129,2025-10-18,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01130,2025-11-14,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01131,2025-08-08,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01132,2025-04-01,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01133,2025-05-16,1,Android,Customer care closed my ticket without solving anything.
+R01134,2025-09-24,2,iOS,One item missing from my order and I still paid in full.
+R01135,2025-06-27,5,Android,"Nice offers and cashback, saves a lot of money."
+R01136,2025-06-09,2,Android,"Promised 30 min, got it in 70. Never again."
+R01137,2025-05-11,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01138,2025-07-18,1,iOS,"Promised 30 min, got it in 70. Never again."
+R01139,2025-06-29,2,iOS,"Promised 30 min, got it in 70. Never again."
+R01140,2025-08-17,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01141,2025-07-07,4,Android,Love the choice of cuisines and clean app design.
+R01142,2025-03-22,3,iOS,Search is slow and the app freezes on my phone.
+R01143,2025-03-31,5,Android,"Nice offers and cashback, saves a lot of money."
+R01144,2025-12-16,5,Android,Best deals compared to other apps.
+R01145,2025-07-08,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01146,2025-11-17,2,Android,So many extra charges! The menu price means nothing.
+R01147,2025-04-06,4,iOS,"Arrived before time, rider was polite. Very happy."
+R01148,2025-07-13,5,Android,Best deals compared to other apps.
+R01149,2025-12-15,1,Android,One item missing from my order and I still paid in full.
+R01150,2025-08-15,2,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01151,2025-07-10,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01152,2025-04-09,2,Android,"Order arrived 36 minutes late, food was cold and nobody told me."
+R01153,2025-06-06,5,iOS,Quick and reliable. Tracking was accurate.
+R01154,2025-08-29,2,Android,"Received the wrong dish, half the order was missing."
+R01155,2025-05-27,1,Android,One item missing from my order and I still paid in full.
+R01156,2025-10-11,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01157,2025-04-05,2,iOS,Coupon would not apply and the app kept logging me out.
+R01158,2025-06-09,2,iOS,App crashed on payment and I got charged twice.
+R01159,2025-11-03,2,iOS,One item missing from my order and I still paid in full.
+R01160,2025-04-17,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01161,2025-06-15,2,Android,"Promised 30 min, got it in 70. Never again."
+R01162,2025-12-21,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01163,2025-11-30,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01164,2025-12-19,2,Android,So many extra charges! The menu price means nothing.
+R01165,2025-03-21,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01166,2025-11-22,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01167,2025-12-01,4,Android,"Nice offers and cashback, saves a lot of money."
+R01168,2025-08-20,1,Android,"Promised 30 min, got it in 70. Never again."
+R01169,2025-04-16,4,Android,Love the choice of cuisines and clean app design.
+R01170,2025-03-29,2,iOS,One item missing from my order and I still paid in full.
+R01171,2025-07-12,2,Android,"Promised 30 min, got it in 70. Never again."
+R01172,2025-07-11,1,iOS,One item missing from my order and I still paid in full.
+R01173,2025-10-10,5,iOS,Best deals compared to other apps.
+R01174,2025-07-01,1,Android,So many extra charges! The menu price means nothing.
+R01175,2025-07-11,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01176,2025-06-30,2,Android,Coupon would not apply and the app kept logging me out.
+R01177,2025-12-04,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01178,2025-06-22,4,iOS,"Super fast delivery, hot food in 20 minutes."
+R01179,2025-09-10,2,Android,"Received the wrong dish, half the order was missing."
+R01180,2025-09-27,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01181,2025-05-15,1,Android,"Promised 30 min, got it in 70. Never again."
+R01182,2025-06-23,1,Android,"Received the wrong dish, half the order was missing."
+R01183,2025-06-07,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01184,2025-08-24,3,Android,App crashed on payment and I got charged twice.
+R01185,2025-11-28,4,Android,Quick and reliable. Tracking was accurate.
+R01186,2025-06-11,2,Android,So many extra charges! The menu price means nothing.
+R01187,2025-10-25,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01188,2025-09-13,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01189,2025-08-13,2,Android,Fries were stale and the curry had leaked everywhere.
+R01190,2025-12-10,2,Android,So many extra charges! The menu price means nothing.
+R01191,2025-06-17,1,iOS,"Order arrived 32 minutes late, food was cold and nobody told me."
+R01192,2025-05-18,2,Android,Coupon would not apply and the app kept logging me out.
+R01193,2025-12-06,4,Android,"Great discounts on first order, loved the coupons!"
+R01194,2025-03-05,5,Android,"Huge variety of restaurants, easy to find what I want."
+R01195,2025-07-29,1,Android,"Promised 30 min, got it in 70. Never again."
+R01196,2025-09-15,2,Android,"Promised 30 min, got it in 70. Never again."
+R01197,2025-12-24,5,Android,Best deals compared to other apps.
+R01198,2025-09-03,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01199,2025-06-13,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01200,2025-08-31,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01201,2025-09-11,2,Android,Search is slow and the app freezes on my phone.
+R01202,2025-03-31,1,Android,So many extra charges! The menu price means nothing.
+R01203,2025-12-07,4,Android,"Nice offers and cashback, saves a lot of money."
+R01204,2025-07-09,1,Android,Customer care closed my ticket without solving anything.
+R01205,2025-09-01,2,iOS,Customer care closed my ticket without solving anything.
+R01206,2025-09-14,1,Android,"Received the wrong dish, half the order was missing."
+R01207,2025-11-09,1,iOS,One item missing from my order and I still paid in full.
+R01208,2025-05-09,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01209,2025-11-26,3,Android,Search is slow and the app freezes on my phone.
+R01210,2025-03-23,1,Android,Missing items again. Third time this month.
+R01211,2025-12-13,2,iOS,Coupon would not apply and the app kept logging me out.
+R01212,2025-10-31,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01213,2025-04-09,2,Android,One item missing from my order and I still paid in full.
+R01214,2025-08-25,2,Android,"Promised 30 min, got it in 70. Never again."
+R01215,2025-04-10,3,iOS,Fries were stale and the curry had leaked everywhere.
+R01216,2025-12-16,1,Android,"Promised 30 min, got it in 70. Never again."
+R01217,2025-04-25,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01218,2025-08-03,2,Android,So many extra charges! The menu price means nothing.
+R01219,2025-11-13,1,Android,"Promised 30 min, got it in 70. Never again."
+R01220,2025-11-09,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01221,2025-03-29,4,Android,Love the choice of cuisines and clean app design.
+R01222,2025-10-04,2,iOS,Missing items again. Third time this month.
+R01223,2025-08-10,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01224,2025-09-03,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01225,2025-05-19,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01226,2025-05-02,2,iOS,"Received the wrong dish, half the order was missing."
+R01227,2025-09-30,2,Android,Missing items again. Third time this month.
+R01228,2025-07-08,2,iOS,Customer care closed my ticket without solving anything.
+R01229,2025-12-05,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01230,2025-07-13,5,iOS,Quick and reliable. Tracking was accurate.
+R01231,2025-12-15,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01232,2025-09-15,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01233,2025-04-05,4,Android,"Nice offers and cashback, saves a lot of money."
+R01234,2025-10-10,5,Android,"Huge variety of restaurants, easy to find what I want."
+R01235,2025-05-19,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01236,2025-09-25,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01237,2025-10-11,2,Android,Search is slow and the app freezes on my phone.
+R01238,2025-05-16,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01239,2025-09-06,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01240,2025-12-19,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01241,2025-12-25,1,Android,Customer care closed my ticket without solving anything.
+R01242,2025-08-25,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01243,2025-09-11,5,Android,"Nice offers and cashback, saves a lot of money."
+R01244,2025-12-10,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01245,2025-11-21,5,Android,Best deals compared to other apps.
+R01246,2025-10-10,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01247,2025-07-08,1,Android,"Received the wrong dish, half the order was missing."
+R01248,2025-12-16,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01249,2025-09-01,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01250,2025-05-31,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01251,2025-03-06,5,Android,Quick and reliable. Tracking was accurate.
+R01252,2025-11-14,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01253,2025-08-24,4,Android,Quick and reliable. Tracking was accurate.
+R01254,2025-07-03,3,Android,App crashed on payment and I got charged twice.
+R01255,2025-03-24,4,iOS,Love the choice of cuisines and clean app design.
+R01256,2025-07-11,4,Android,Love the choice of cuisines and clean app design.
+R01257,2025-12-22,2,Android,Customer care closed my ticket without solving anything.
+R01258,2025-12-18,2,Android,So many extra charges! The menu price means nothing.
+R01259,2025-06-05,5,Android,Best deals compared to other apps.
+R01260,2025-05-29,5,Android,Best deals compared to other apps.
+R01261,2025-10-15,2,iOS,Coupon would not apply and the app kept logging me out.
+R01262,2025-12-20,4,iOS,"Super fast delivery, hot food in 20 minutes."
+R01263,2025-06-17,2,iOS,"Order arrived 55 minutes late, food was cold and nobody told me."
+R01264,2025-10-02,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01265,2025-10-29,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01266,2025-07-06,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01267,2025-03-10,1,Android,Customer care closed my ticket without solving anything.
+R01268,2025-05-10,1,iOS,"Order arrived 27 minutes late, food was cold and nobody told me."
+R01269,2025-07-12,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01270,2025-07-10,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01271,2025-10-04,4,Android,"Arrived before time, rider was polite. Very happy."
+R01272,2025-10-30,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01273,2025-07-09,2,iOS,Fries were stale and the curry had leaked everywhere.
+R01274,2025-07-29,2,Android,Search is slow and the app freezes on my phone.
+R01275,2025-08-30,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01276,2025-08-18,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01277,2025-07-14,1,Android,Customer care closed my ticket without solving anything.
+R01278,2025-11-29,1,Android,One item missing from my order and I still paid in full.
+R01279,2025-05-25,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01280,2025-04-07,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01281,2025-11-28,1,iOS,One item missing from my order and I still paid in full.
+R01282,2025-12-19,5,iOS,Quick and reliable. Tracking was accurate.
+R01283,2025-05-07,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01284,2025-07-16,3,iOS,Search is slow and the app freezes on my phone.
+R01285,2025-04-20,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01286,2025-08-22,1,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01287,2025-05-13,4,Android,"Huge variety of restaurants, easy to find what I want."
+R01288,2025-12-14,4,iOS,Quick and reliable. Tracking was accurate.
+R01289,2025-07-06,5,iOS,Best deals compared to other apps.
+R01290,2025-06-10,3,iOS,Search is slow and the app freezes on my phone.
+R01291,2025-03-23,4,Android,Love the choice of cuisines and clean app design.
+R01292,2025-09-19,3,iOS,Fries were stale and the curry had leaked everywhere.
+R01293,2025-08-25,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01294,2025-11-08,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01295,2025-06-12,5,Android,Quick and reliable. Tracking was accurate.
+R01296,2025-04-30,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01297,2025-07-26,2,Android,"Received the wrong dish, half the order was missing."
+R01298,2025-04-27,3,Android,Coupon would not apply and the app kept logging me out.
+R01299,2025-11-08,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01300,2025-07-22,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01301,2025-09-24,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01302,2025-05-24,2,Android,Coupon would not apply and the app kept logging me out.
+R01303,2025-10-22,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01304,2025-06-06,5,Android,Love the choice of cuisines and clean app design.
+R01305,2025-03-09,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01306,2025-03-11,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01307,2025-06-13,2,Android,"Promised 30 min, got it in 70. Never again."
+R01308,2025-04-18,2,Android,Customer care closed my ticket without solving anything.
+R01309,2025-04-19,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01310,2025-06-18,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01311,2025-06-03,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01312,2025-08-18,1,Android,"Order arrived 70 minutes late, food was cold and nobody told me."
+R01313,2025-06-15,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01314,2025-12-05,2,Android,App crashed on payment and I got charged twice.
+R01315,2025-09-09,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01316,2025-07-24,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01317,2025-12-13,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01318,2025-12-02,5,Android,"Huge variety of restaurants, easy to find what I want."
+R01319,2025-03-12,1,Android,Missing items again. Third time this month.
+R01320,2025-03-10,5,Android,"Great discounts on first order, loved the coupons!"
+R01321,2025-10-02,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01322,2025-06-21,5,Android,"Great discounts on first order, loved the coupons!"
+R01323,2025-11-18,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01324,2025-12-17,3,Android,Fries were stale and the curry had leaked everywhere.
+R01325,2025-12-03,3,Android,Coupon would not apply and the app kept logging me out.
+R01326,2025-04-29,2,Android,"Promised 30 min, got it in 70. Never again."
+R01327,2025-07-16,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01328,2025-07-24,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01329,2025-09-22,2,iOS,"Promised 30 min, got it in 70. Never again."
+R01330,2025-10-28,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01331,2025-09-16,2,Android,"Order arrived 53 minutes late, food was cold and nobody told me."
+R01332,2025-04-30,5,Android,Best deals compared to other apps.
+R01333,2025-06-29,1,Android,"Received the wrong dish, half the order was missing."
+R01334,2025-08-18,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01335,2025-09-29,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01336,2025-06-09,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01337,2025-10-21,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01338,2025-12-06,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01339,2025-06-17,2,Android,"Order arrived 36 minutes late, food was cold and nobody told me."
+R01340,2025-09-12,2,Android,"Order arrived 71 minutes late, food was cold and nobody told me."
+R01341,2025-09-15,2,iOS,So many extra charges! The menu price means nothing.
+R01342,2025-08-18,3,Android,App crashed on payment and I got charged twice.
+R01343,2025-08-28,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R01344,2025-04-16,1,Android,So many extra charges! The menu price means nothing.
+R01345,2025-12-06,4,Android,"Great discounts on first order, loved the coupons!"
+R01346,2025-10-10,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01347,2025-10-29,1,Android,So many extra charges! The menu price means nothing.
+R01348,2025-11-04,3,Android,App crashed on payment and I got charged twice.
+R01349,2025-09-01,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01350,2025-12-07,2,Android,Fries were stale and the curry had leaked everywhere.
+R01351,2025-10-25,4,Android,"Great discounts on first order, loved the coupons!"
+R01352,2025-06-02,1,Android,So many extra charges! The menu price means nothing.
+R01353,2025-08-10,1,iOS,Customer care closed my ticket without solving anything.
+R01354,2025-07-04,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01355,2025-07-05,4,iOS,"Nice offers and cashback, saves a lot of money."
+R01356,2025-09-20,1,Android,Customer care closed my ticket without solving anything.
+R01357,2025-03-13,2,iOS,App crashed on payment and I got charged twice.
+R01358,2025-12-06,4,iOS,"Arrived before time, rider was polite. Very happy."
+R01359,2025-11-26,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01360,2025-09-18,1,iOS,"Order arrived 57 minutes late, food was cold and nobody told me."
+R01361,2025-10-20,2,iOS,"Order arrived 21 minutes late, food was cold and nobody told me."
+R01362,2025-10-16,2,iOS,"Received the wrong dish, half the order was missing."
+R01363,2025-12-08,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01364,2025-09-12,2,Android,So many extra charges! The menu price means nothing.
+R01365,2025-07-03,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01366,2025-08-23,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01367,2025-10-31,3,Android,App crashed on payment and I got charged twice.
+R01368,2025-05-13,2,iOS,"Order arrived 61 minutes late, food was cold and nobody told me."
+R01369,2025-12-04,1,Android,Customer care closed my ticket without solving anything.
+R01370,2025-06-27,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01371,2025-06-10,1,Android,"Received the wrong dish, half the order was missing."
+R01372,2025-12-25,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01373,2025-11-28,1,Android,So many extra charges! The menu price means nothing.
+R01374,2025-10-21,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01375,2025-04-20,1,Android,Customer care closed my ticket without solving anything.
+R01376,2025-08-19,3,Android,Coupon would not apply and the app kept logging me out.
+R01377,2025-09-08,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01378,2025-08-07,4,iOS,"Great discounts on first order, loved the coupons!"
+R01379,2025-04-19,5,Android,"Arrived before time, rider was polite. Very happy."
+R01380,2025-05-18,1,iOS,Customer care closed my ticket without solving anything.
+R01381,2025-09-24,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01382,2025-05-31,1,Android,One item missing from my order and I still paid in full.
+R01383,2025-10-01,2,iOS,Coupon would not apply and the app kept logging me out.
+R01384,2025-12-11,1,Android,"Order arrived 57 minutes late, food was cold and nobody told me."
+R01385,2025-10-24,2,Android,Fries were stale and the curry had leaked everywhere.
+R01386,2025-07-26,1,Android,So many extra charges! The menu price means nothing.
+R01387,2025-12-05,2,Android,Customer care closed my ticket without solving anything.
+R01388,2025-08-22,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01389,2025-11-05,2,Android,One item missing from my order and I still paid in full.
+R01390,2025-09-30,1,iOS,So many extra charges! The menu price means nothing.
+R01391,2025-07-25,5,Android,"Nice offers and cashback, saves a lot of money."
+R01392,2025-04-05,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01393,2025-05-25,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01394,2025-12-24,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01395,2025-03-09,1,iOS,Customer care closed my ticket without solving anything.
+R01396,2025-06-10,1,Android,"Received the wrong dish, half the order was missing."
+R01397,2025-10-10,2,Android,"Promised 30 min, got it in 70. Never again."
+R01398,2025-06-04,5,Android,"Great discounts on first order, loved the coupons!"
+R01399,2025-04-01,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01400,2025-06-03,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01401,2025-05-22,2,Android,Customer care closed my ticket without solving anything.
+R01402,2025-06-05,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01403,2025-07-31,1,Android,Missing items again. Third time this month.
+R01404,2025-11-20,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01405,2025-05-28,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01406,2025-04-11,1,Android,So many extra charges! The menu price means nothing.
+R01407,2025-04-27,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01408,2025-07-13,2,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01409,2025-10-29,1,Android,So many extra charges! The menu price means nothing.
+R01410,2025-07-09,4,iOS,"Nice offers and cashback, saves a lot of money."
+R01411,2025-03-28,4,Android,Best deals compared to other apps.
+R01412,2025-03-25,4,Android,"Arrived before time, rider was polite. Very happy."
+R01413,2025-09-02,2,Android,App crashed on payment and I got charged twice.
+R01414,2025-07-04,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01415,2025-08-24,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01416,2025-04-24,1,Android,Missing items again. Third time this month.
+R01417,2025-12-02,4,iOS,"Arrived before time, rider was polite. Very happy."
+R01418,2025-07-05,2,Android,App crashed on payment and I got charged twice.
+R01419,2025-08-23,2,iOS,"Promised 30 min, got it in 70. Never again."
+R01420,2025-11-24,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R01421,2025-12-22,2,iOS,So many extra charges! The menu price means nothing.
+R01422,2025-05-09,4,Android,"Arrived before time, rider was polite. Very happy."
+R01423,2025-09-24,1,Android,Missing items again. Third time this month.
+R01424,2025-05-16,2,Android,One item missing from my order and I still paid in full.
+R01425,2025-06-01,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01426,2025-11-06,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01427,2025-04-09,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01428,2025-06-20,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01429,2025-05-03,2,Android,One item missing from my order and I still paid in full.
+R01430,2025-06-08,1,Android,So many extra charges! The menu price means nothing.
+R01431,2025-11-05,3,Android,Search is slow and the app freezes on my phone.
+R01432,2025-11-08,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01433,2025-05-19,1,Android,So many extra charges! The menu price means nothing.
+R01434,2025-09-29,2,Android,Coupon would not apply and the app kept logging me out.
+R01435,2025-07-27,5,Android,"Great discounts on first order, loved the coupons!"
+R01436,2025-08-02,2,Android,Fries were stale and the curry had leaked everywhere.
+R01437,2025-07-18,4,Android,"Great discounts on first order, loved the coupons!"
+R01438,2025-08-12,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01439,2025-07-30,5,Android,"Nice offers and cashback, saves a lot of money."
+R01440,2025-03-13,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01441,2025-11-03,2,iOS,"Received the wrong dish, half the order was missing."
+R01442,2025-03-15,2,Android,One item missing from my order and I still paid in full.
+R01443,2025-07-27,3,iOS,Search is slow and the app freezes on my phone.
+R01444,2025-05-27,2,Android,One item missing from my order and I still paid in full.
+R01445,2025-12-10,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01446,2025-10-09,5,Android,Best deals compared to other apps.
+R01447,2025-04-01,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01448,2025-08-27,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R01449,2025-05-21,1,Android,"Promised 30 min, got it in 70. Never again."
+R01450,2025-05-25,1,Android,"Promised 30 min, got it in 70. Never again."
+R01451,2025-09-17,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01452,2025-09-08,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01453,2025-09-09,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01454,2025-10-09,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01455,2025-09-17,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R01456,2025-05-30,2,Android,"Order arrived 55 minutes late, food was cold and nobody told me."
+R01457,2025-12-15,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01458,2025-09-11,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01459,2025-10-04,1,Android,"Received the wrong dish, half the order was missing."
+R01460,2025-04-01,2,Android,Missing items again. Third time this month.
+R01461,2025-09-16,1,Android,"Order arrived 72 minutes late, food was cold and nobody told me."
+R01462,2025-08-17,1,Android,Missing items again. Third time this month.
+R01463,2025-12-12,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01464,2025-05-06,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01465,2025-05-04,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01466,2025-09-12,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01467,2025-09-05,1,Android,Missing items again. Third time this month.
+R01468,2025-10-11,2,iOS,"Received the wrong dish, half the order was missing."
+R01469,2025-08-12,2,Android,Customer care closed my ticket without solving anything.
+R01470,2025-12-09,1,iOS,One item missing from my order and I still paid in full.
+R01471,2025-10-27,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01472,2025-07-19,2,Android,"Order arrived 31 minutes late, food was cold and nobody told me."
+R01473,2025-10-25,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01474,2025-04-28,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01475,2025-10-19,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01476,2025-10-18,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01477,2025-12-22,3,Android,Coupon would not apply and the app kept logging me out.
+R01478,2025-10-26,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01479,2025-11-04,5,iOS,"Nice offers and cashback, saves a lot of money."
+R01480,2025-09-03,2,Android,App crashed on payment and I got charged twice.
+R01481,2025-03-29,2,Android,Missing items again. Third time this month.
+R01482,2025-08-19,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01483,2025-08-04,1,iOS,"Promised 30 min, got it in 70. Never again."
+R01484,2025-08-23,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01485,2025-11-13,2,iOS,"Order arrived 41 minutes late, food was cold and nobody told me."
+R01486,2025-06-29,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01487,2025-11-20,2,Android,"Promised 30 min, got it in 70. Never again."
+R01488,2025-04-07,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01489,2025-03-12,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01490,2025-04-11,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01491,2025-06-01,2,iOS,Fries were stale and the curry had leaked everywhere.
+R01492,2025-05-30,2,Android,"Order arrived 20 minutes late, food was cold and nobody told me."
+R01493,2025-10-03,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01494,2025-07-07,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01495,2025-06-28,2,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01496,2025-05-08,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01497,2025-03-10,1,iOS,"Promised 30 min, got it in 70. Never again."
+R01498,2025-12-03,2,iOS,One item missing from my order and I still paid in full.
+R01499,2025-09-16,3,Android,App crashed on payment and I got charged twice.
+R01500,2025-04-12,5,Android,"Great discounts on first order, loved the coupons!"
+R01501,2025-12-18,2,Android,"Received the wrong dish, half the order was missing."
+R01502,2025-07-12,1,Android,So many extra charges! The menu price means nothing.
+R01503,2025-07-20,1,Android,"Order arrived 40 minutes late, food was cold and nobody told me."
+R01504,2025-06-14,2,Android,Fries were stale and the curry had leaked everywhere.
+R01505,2025-04-17,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01506,2025-12-01,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R01507,2025-10-10,2,Android,Fries were stale and the curry had leaked everywhere.
+R01508,2025-08-31,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01509,2025-06-05,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01510,2025-04-21,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01511,2025-10-16,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01512,2025-05-07,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01513,2025-11-16,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01514,2025-10-07,3,iOS,Coupon would not apply and the app kept logging me out.
+R01515,2025-11-20,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01516,2025-05-31,4,Android,"Arrived before time, rider was polite. Very happy."
+R01517,2025-03-30,1,iOS,Customer care closed my ticket without solving anything.
+R01518,2025-06-14,2,Android,One item missing from my order and I still paid in full.
+R01519,2025-05-13,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01520,2025-10-18,2,Android,Fries were stale and the curry had leaked everywhere.
+R01521,2025-06-12,1,Android,So many extra charges! The menu price means nothing.
+R01522,2025-11-02,2,iOS,Missing items again. Third time this month.
+R01523,2025-03-21,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01524,2025-11-22,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R01525,2025-04-05,2,Android,"Order arrived 31 minutes late, food was cold and nobody told me."
+R01526,2025-04-28,2,Android,"Order arrived 66 minutes late, food was cold and nobody told me."
+R01527,2025-03-03,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01528,2025-08-26,2,iOS,Fries were stale and the curry had leaked everywhere.
+R01529,2025-08-25,2,Android,"Order arrived 22 minutes late, food was cold and nobody told me."
+R01530,2025-08-22,1,Android,Missing items again. Third time this month.
+R01531,2025-06-08,1,iOS,"Promised 30 min, got it in 70. Never again."
+R01532,2025-07-05,3,iOS,Search is slow and the app freezes on my phone.
+R01533,2025-08-21,2,Android,So many extra charges! The menu price means nothing.
+R01534,2025-05-21,1,Android,"Promised 30 min, got it in 70. Never again."
+R01535,2025-05-11,5,Android,"Nice offers and cashback, saves a lot of money."
+R01536,2025-07-31,4,Android,"Great discounts on first order, loved the coupons!"
+R01537,2025-04-14,1,Android,Missing items again. Third time this month.
+R01538,2025-04-18,3,Android,Coupon would not apply and the app kept logging me out.
+R01539,2025-03-19,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01540,2025-05-28,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01541,2025-03-15,2,Android,So many extra charges! The menu price means nothing.
+R01542,2025-04-05,2,iOS,App crashed on payment and I got charged twice.
+R01543,2025-12-07,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01544,2025-07-26,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01545,2025-11-18,4,Android,Quick and reliable. Tracking was accurate.
+R01546,2025-09-09,2,Android,"Order arrived 22 minutes late, food was cold and nobody told me."
+R01547,2025-11-20,1,Android,So many extra charges! The menu price means nothing.
+R01548,2025-08-07,1,Android,Customer care closed my ticket without solving anything.
+R01549,2025-08-29,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01550,2025-09-14,4,Android,"Nice offers and cashback, saves a lot of money."
+R01551,2025-11-12,3,Android,Fries were stale and the curry had leaked everywhere.
+R01552,2025-12-13,4,Android,Best deals compared to other apps.
+R01553,2025-03-29,4,iOS,"Great discounts on first order, loved the coupons!"
+R01554,2025-04-19,4,Android,"Great discounts on first order, loved the coupons!"
+R01555,2025-08-27,4,iOS,Best deals compared to other apps.
+R01556,2025-07-16,3,Android,Coupon would not apply and the app kept logging me out.
+R01557,2025-10-27,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01558,2025-12-15,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01559,2025-09-23,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01560,2025-06-11,5,iOS,"Nice offers and cashback, saves a lot of money."
+R01561,2025-06-04,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01562,2025-11-14,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01563,2025-12-04,5,Android,"Great discounts on first order, loved the coupons!"
+R01564,2025-08-19,2,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01565,2025-10-13,4,Android,"Arrived before time, rider was polite. Very happy."
+R01566,2025-04-28,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01567,2025-03-12,3,Android,Fries were stale and the curry had leaked everywhere.
+R01568,2025-08-19,3,Android,Coupon would not apply and the app kept logging me out.
+R01569,2025-04-30,5,Android,"Arrived before time, rider was polite. Very happy."
+R01570,2025-11-05,2,Android,So many extra charges! The menu price means nothing.
+R01571,2025-04-25,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01572,2025-06-15,5,Android,"Great discounts on first order, loved the coupons!"
+R01573,2025-11-07,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01574,2025-09-01,2,iOS,One item missing from my order and I still paid in full.
+R01575,2025-09-06,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01576,2025-04-15,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01577,2025-08-04,3,Android,Search is slow and the app freezes on my phone.
+R01578,2025-03-12,2,Android,One item missing from my order and I still paid in full.
+R01579,2025-11-19,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R01580,2025-10-16,2,Android,App crashed on payment and I got charged twice.
+R01581,2025-07-06,2,Android,"Received the wrong dish, half the order was missing."
+R01582,2025-05-03,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01583,2025-03-09,1,Android,One item missing from my order and I still paid in full.
+R01584,2025-09-21,2,Android,Missing items again. Third time this month.
+R01585,2025-10-03,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01586,2025-08-01,1,Android,"Order arrived 44 minutes late, food was cold and nobody told me."
+R01587,2025-05-08,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01588,2025-09-04,2,Android,Missing items again. Third time this month.
+R01589,2025-06-11,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01590,2025-04-22,2,Android,Fries were stale and the curry had leaked everywhere.
+R01591,2025-05-16,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01592,2025-11-17,1,Android,Customer care closed my ticket without solving anything.
+R01593,2025-10-31,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01594,2025-06-18,1,Android,"Order arrived 37 minutes late, food was cold and nobody told me."
+R01595,2025-12-09,1,iOS,"Promised 30 min, got it in 70. Never again."
+R01596,2025-12-22,5,iOS,"Huge variety of restaurants, easy to find what I want."
+R01597,2025-03-08,5,Android,Best deals compared to other apps.
+R01598,2025-03-07,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01599,2025-12-03,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01600,2025-11-27,2,iOS,Missing items again. Third time this month.
+R01601,2025-10-27,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01602,2025-06-01,2,Android,"Promised 30 min, got it in 70. Never again."
+R01603,2025-05-22,2,Android,Customer care closed my ticket without solving anything.
+R01604,2025-10-30,2,Android,"Order arrived 64 minutes late, food was cold and nobody told me."
+R01605,2025-06-23,4,Android,Best deals compared to other apps.
+R01606,2025-09-24,3,Android,App crashed on payment and I got charged twice.
+R01607,2025-11-04,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01608,2025-05-31,5,iOS,"Great discounts on first order, loved the coupons!"
+R01609,2025-09-04,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01610,2025-06-01,2,Android,App crashed on payment and I got charged twice.
+R01611,2025-08-09,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01612,2025-03-19,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01613,2025-03-08,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01614,2025-07-26,1,Android,One item missing from my order and I still paid in full.
+R01615,2025-07-21,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01616,2025-12-13,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01617,2025-09-22,1,Android,One item missing from my order and I still paid in full.
+R01618,2025-04-19,2,Android,Search is slow and the app freezes on my phone.
+R01619,2025-05-20,3,Android,Search is slow and the app freezes on my phone.
+R01620,2025-08-02,2,iOS,Fries were stale and the curry had leaked everywhere.
+R01621,2025-10-20,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01622,2025-08-26,2,iOS,Missing items again. Third time this month.
+R01623,2025-12-14,2,Android,Missing items again. Third time this month.
+R01624,2025-03-16,5,iOS,"Huge variety of restaurants, easy to find what I want."
+R01625,2025-04-21,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01626,2025-06-19,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01627,2025-12-10,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01628,2025-09-03,4,Android,Quick and reliable. Tracking was accurate.
+R01629,2025-05-06,1,Android,Missing items again. Third time this month.
+R01630,2025-11-28,5,Android,"Great discounts on first order, loved the coupons!"
+R01631,2025-07-14,2,iOS,"Order arrived 33 minutes late, food was cold and nobody told me."
+R01632,2025-06-27,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01633,2025-11-23,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01634,2025-11-10,4,Android,"Nice offers and cashback, saves a lot of money."
+R01635,2025-03-11,2,Android,Search is slow and the app freezes on my phone.
+R01636,2025-04-27,1,Android,"Order arrived 23 minutes late, food was cold and nobody told me."
+R01637,2025-10-04,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01638,2025-03-17,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R01639,2025-08-25,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01640,2025-08-02,3,Android,Coupon would not apply and the app kept logging me out.
+R01641,2025-06-19,4,Android,"Great discounts on first order, loved the coupons!"
+R01642,2025-11-15,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01643,2025-10-26,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01644,2025-05-19,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01645,2025-11-01,5,Android,Love the choice of cuisines and clean app design.
+R01646,2025-07-06,2,iOS,"Received the wrong dish, half the order was missing."
+R01647,2025-08-20,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01648,2025-11-02,2,iOS,App crashed on payment and I got charged twice.
+R01649,2025-07-06,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01650,2025-09-13,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01651,2025-08-03,2,Android,"Promised 30 min, got it in 70. Never again."
+R01652,2025-06-17,5,Android,Best deals compared to other apps.
+R01653,2025-05-20,3,iOS,Search is slow and the app freezes on my phone.
+R01654,2025-11-28,4,Android,Quick and reliable. Tracking was accurate.
+R01655,2025-11-06,5,iOS,Love the choice of cuisines and clean app design.
+R01656,2025-03-18,1,Android,So many extra charges! The menu price means nothing.
+R01657,2025-11-16,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01658,2025-11-26,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01659,2025-07-30,2,Android,"Promised 30 min, got it in 70. Never again."
+R01660,2025-12-02,2,iOS,"Received the wrong dish, half the order was missing."
+R01661,2025-03-03,1,iOS,Missing items again. Third time this month.
+R01662,2025-07-03,1,iOS,Missing items again. Third time this month.
+R01663,2025-09-30,1,Android,So many extra charges! The menu price means nothing.
+R01664,2025-04-13,1,Android,"Promised 30 min, got it in 70. Never again."
+R01665,2025-05-03,2,Android,"Promised 30 min, got it in 70. Never again."
+R01666,2025-05-19,2,Android,Missing items again. Third time this month.
+R01667,2025-05-02,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01668,2025-06-01,5,iOS,"Great discounts on first order, loved the coupons!"
+R01669,2025-10-24,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01670,2025-09-04,1,Android,Missing items again. Third time this month.
+R01671,2025-05-14,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01672,2025-09-18,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01673,2025-09-16,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01674,2025-03-04,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R01675,2025-10-31,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01676,2025-10-31,2,Android,Customer care closed my ticket without solving anything.
+R01677,2025-09-15,5,Android,"Nice offers and cashback, saves a lot of money."
+R01678,2025-09-30,1,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01679,2025-04-26,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R01680,2025-06-06,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01681,2025-10-06,2,Android,App crashed on payment and I got charged twice.
+R01682,2025-11-19,2,Android,Missing items again. Third time this month.
+R01683,2025-08-14,3,Android,App crashed on payment and I got charged twice.
+R01684,2025-07-26,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01685,2025-05-25,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01686,2025-04-12,1,Android,Missing items again. Third time this month.
+R01687,2025-05-17,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01688,2025-06-16,2,iOS,One item missing from my order and I still paid in full.
+R01689,2025-06-22,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R01690,2025-05-26,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01691,2025-09-09,2,Android,Search is slow and the app freezes on my phone.
+R01692,2025-08-16,2,Android,So many extra charges! The menu price means nothing.
+R01693,2025-06-10,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01694,2025-07-16,2,Android,Customer care closed my ticket without solving anything.
+R01695,2025-06-09,2,iOS,"Received the wrong dish, half the order was missing."
+R01696,2025-06-11,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01697,2025-10-10,4,Android,Quick and reliable. Tracking was accurate.
+R01698,2025-12-10,2,Android,"Order arrived 24 minutes late, food was cold and nobody told me."
+R01699,2025-12-24,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01700,2025-04-12,2,Android,One item missing from my order and I still paid in full.
+R01701,2025-03-14,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01702,2025-11-14,2,Android,Search is slow and the app freezes on my phone.
+R01703,2025-09-29,3,Android,Search is slow and the app freezes on my phone.
+R01704,2025-07-24,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01705,2025-07-18,1,Android,Customer care closed my ticket without solving anything.
+R01706,2025-11-29,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01707,2025-04-21,2,iOS,Fries were stale and the curry had leaked everywhere.
+R01708,2025-06-29,3,Android,Coupon would not apply and the app kept logging me out.
+R01709,2025-05-27,2,Android,Fries were stale and the curry had leaked everywhere.
+R01710,2025-03-14,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01711,2025-11-01,5,iOS,"Great discounts on first order, loved the coupons!"
+R01712,2025-10-13,1,Android,"Promised 30 min, got it in 70. Never again."
+R01713,2025-09-16,3,Android,App crashed on payment and I got charged twice.
+R01714,2025-10-18,2,Android,So many extra charges! The menu price means nothing.
+R01715,2025-11-04,2,Android,"Promised 30 min, got it in 70. Never again."
+R01716,2025-11-30,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01717,2025-07-19,2,iOS,Fries were stale and the curry had leaked everywhere.
+R01718,2025-03-26,4,Android,Best deals compared to other apps.
+R01719,2025-06-29,1,Android,"Order arrived 48 minutes late, food was cold and nobody told me."
+R01720,2025-12-20,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01721,2025-09-22,1,Android,"Order arrived 50 minutes late, food was cold and nobody told me."
+R01722,2025-06-23,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01723,2025-06-21,1,Android,"Order arrived 25 minutes late, food was cold and nobody told me."
+R01724,2025-04-03,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R01725,2025-07-31,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01726,2025-04-14,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01727,2025-11-10,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01728,2025-04-20,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R01729,2025-09-26,1,Android,"Received the wrong dish, half the order was missing."
+R01730,2025-10-21,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01731,2025-05-18,5,Android,"Nice offers and cashback, saves a lot of money."
+R01732,2025-11-17,2,Android,Search is slow and the app freezes on my phone.
+R01733,2025-05-26,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01734,2025-05-18,1,Android,One item missing from my order and I still paid in full.
+R01735,2025-08-21,4,Android,"Nice offers and cashback, saves a lot of money."
+R01736,2025-07-16,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01737,2025-05-14,5,Android,"Great discounts on first order, loved the coupons!"
+R01738,2025-09-01,2,iOS,Missing items again. Third time this month.
+R01739,2025-04-26,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01740,2025-10-16,1,Android,"Promised 30 min, got it in 70. Never again."
+R01741,2025-07-30,4,iOS,"Great discounts on first order, loved the coupons!"
+R01742,2025-07-16,1,iOS,Customer care closed my ticket without solving anything.
+R01743,2025-06-18,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01744,2025-03-16,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R01745,2025-10-29,4,Android,"Nice offers and cashback, saves a lot of money."
+R01746,2025-11-21,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R01747,2025-11-06,2,iOS,One item missing from my order and I still paid in full.
+R01748,2025-05-02,5,Android,"Arrived before time, rider was polite. Very happy."
+R01749,2025-12-21,1,iOS,"Promised 30 min, got it in 70. Never again."
+R01750,2025-07-27,4,Android,Love the choice of cuisines and clean app design.
+R01751,2025-07-05,2,Android,"Promised 30 min, got it in 70. Never again."
+R01752,2025-05-08,1,Android,Customer care closed my ticket without solving anything.
+R01753,2025-10-18,2,Android,"Order arrived 59 minutes late, food was cold and nobody told me."
+R01754,2025-03-06,1,Android,Missing items again. Third time this month.
+R01755,2025-07-24,2,Android,Missing items again. Third time this month.
+R01756,2025-09-11,1,Android,"Promised 30 min, got it in 70. Never again."
+R01757,2025-03-07,3,iOS,Coupon would not apply and the app kept logging me out.
+R01758,2025-06-12,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01759,2025-08-12,4,Android,Love the choice of cuisines and clean app design.
+R01760,2025-12-22,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R01761,2025-09-09,3,Android,Fries were stale and the curry had leaked everywhere.
+R01762,2025-12-15,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01763,2025-05-30,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01764,2025-12-17,1,iOS,So many extra charges! The menu price means nothing.
+R01765,2025-04-23,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01766,2025-03-05,5,Android,"Great discounts on first order, loved the coupons!"
+R01767,2025-07-01,5,Android,"Huge variety of restaurants, easy to find what I want."
+R01768,2025-06-21,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01769,2025-04-05,1,Android,Customer care closed my ticket without solving anything.
+R01770,2025-08-12,5,iOS,Best deals compared to other apps.
+R01771,2025-03-13,5,Android,"Nice offers and cashback, saves a lot of money."
+R01772,2025-11-30,1,Android,Missing items again. Third time this month.
+R01773,2025-10-04,1,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01774,2025-03-11,3,Android,Fries were stale and the curry had leaked everywhere.
+R01775,2025-05-02,1,iOS,"Order arrived 22 minutes late, food was cold and nobody told me."
+R01776,2025-08-18,2,Android,Coupon would not apply and the app kept logging me out.
+R01777,2025-03-09,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01778,2025-08-09,1,Android,"Order arrived 42 minutes late, food was cold and nobody told me."
+R01779,2025-11-23,2,iOS,Customer care closed my ticket without solving anything.
+R01780,2025-04-16,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01781,2025-09-11,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01782,2025-07-20,1,iOS,So many extra charges! The menu price means nothing.
+R01783,2025-08-21,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01784,2025-05-05,5,iOS,Quick and reliable. Tracking was accurate.
+R01785,2025-08-03,1,Android,So many extra charges! The menu price means nothing.
+R01786,2025-03-03,1,Android,So many extra charges! The menu price means nothing.
+R01787,2025-06-17,1,Android,So many extra charges! The menu price means nothing.
+R01788,2025-04-02,2,Android,One item missing from my order and I still paid in full.
+R01789,2025-04-01,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01790,2025-07-26,3,Android,Search is slow and the app freezes on my phone.
+R01791,2025-07-05,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01792,2025-10-06,1,Android,"Received the wrong dish, half the order was missing."
+R01793,2025-11-28,5,Android,"Arrived before time, rider was polite. Very happy."
+R01794,2025-09-17,1,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01795,2025-11-26,2,Android,One item missing from my order and I still paid in full.
+R01796,2025-03-10,4,Android,"Great discounts on first order, loved the coupons!"
+R01797,2025-11-03,2,Android,So many extra charges! The menu price means nothing.
+R01798,2025-03-03,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R01799,2025-08-19,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01800,2025-08-13,5,Android,"Huge variety of restaurants, easy to find what I want."
+R01801,2025-05-13,1,Android,"Order arrived 42 minutes late, food was cold and nobody told me."
+R01802,2025-09-12,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01803,2025-12-24,1,Android,One item missing from my order and I still paid in full.
+R01804,2025-05-21,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01805,2025-10-21,1,Android,"Order arrived 68 minutes late, food was cold and nobody told me."
+R01806,2025-10-16,2,iOS,Coupon would not apply and the app kept logging me out.
+R01807,2025-05-21,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01808,2025-09-13,1,Android,One item missing from my order and I still paid in full.
+R01809,2025-04-04,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01810,2025-05-28,2,Android,Coupon would not apply and the app kept logging me out.
+R01811,2025-09-27,1,Android,So many extra charges! The menu price means nothing.
+R01812,2025-11-19,3,Android,Coupon would not apply and the app kept logging me out.
+R01813,2025-10-07,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01814,2025-04-08,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01815,2025-04-24,5,Android,"Nice offers and cashback, saves a lot of money."
+R01816,2025-09-04,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01817,2025-07-26,4,Android,"Nice offers and cashback, saves a lot of money."
+R01818,2025-10-11,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01819,2025-07-02,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01820,2025-12-15,3,Android,"Food arrived cold and soggy, packaging was poor."
+R01821,2025-09-18,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01822,2025-10-27,5,Android,"Great discounts on first order, loved the coupons!"
+R01823,2025-12-20,3,Android,App crashed on payment and I got charged twice.
+R01824,2025-12-25,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01825,2025-06-24,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01826,2025-04-23,2,iOS,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01827,2025-04-29,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01828,2025-12-24,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01829,2025-09-15,4,iOS,"Arrived before time, rider was polite. Very happy."
+R01830,2025-12-15,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01831,2025-08-27,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01832,2025-07-20,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01833,2025-08-02,2,iOS,Search is slow and the app freezes on my phone.
+R01834,2025-03-12,1,Android,Missing items again. Third time this month.
+R01835,2025-05-18,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01836,2025-08-27,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01837,2025-08-27,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01838,2025-11-25,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01839,2025-12-20,1,iOS,"Received the wrong dish, half the order was missing."
+R01840,2025-03-05,5,Android,Quick and reliable. Tracking was accurate.
+R01841,2025-08-19,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01842,2025-08-08,2,Android,Fries were stale and the curry had leaked everywhere.
+R01843,2025-07-04,4,Android,Quick and reliable. Tracking was accurate.
+R01844,2025-04-14,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01845,2025-10-13,5,Android,"Great discounts on first order, loved the coupons!"
+R01846,2025-03-26,4,Android,Best deals compared to other apps.
+R01847,2025-10-09,2,Android,"Order arrived 27 minutes late, food was cold and nobody told me."
+R01848,2025-07-23,5,Android,"Super fast delivery, hot food in 20 minutes."
+R01849,2025-12-23,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01850,2025-03-25,1,Android,"Received the wrong dish, half the order was missing."
+R01851,2025-11-24,4,Android,"Nice offers and cashback, saves a lot of money."
+R01852,2025-07-28,4,iOS,Quick and reliable. Tracking was accurate.
+R01853,2025-09-26,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01854,2025-07-15,4,Android,"Arrived before time, rider was polite. Very happy."
+R01855,2025-10-27,4,Android,"Nice offers and cashback, saves a lot of money."
+R01856,2025-07-01,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R01857,2025-11-25,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01858,2025-10-28,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01859,2025-05-29,2,iOS,"Promised 30 min, got it in 70. Never again."
+R01860,2025-08-04,2,Android,"Order arrived 64 minutes late, food was cold and nobody told me."
+R01861,2025-03-01,4,Android,Best deals compared to other apps.
+R01862,2025-05-08,2,Android,Missing items again. Third time this month.
+R01863,2025-03-30,2,Android,App crashed on payment and I got charged twice.
+R01864,2025-12-19,1,Android,Customer care closed my ticket without solving anything.
+R01865,2025-04-25,1,Android,So many extra charges! The menu price means nothing.
+R01866,2025-10-14,1,iOS,So many extra charges! The menu price means nothing.
+R01867,2025-07-15,3,Android,App crashed on payment and I got charged twice.
+R01868,2025-04-20,1,Android,So many extra charges! The menu price means nothing.
+R01869,2025-04-17,3,Android,Fries were stale and the curry had leaked everywhere.
+R01870,2025-10-04,2,iOS,Customer care closed my ticket without solving anything.
+R01871,2025-12-15,4,Android,"Great discounts on first order, loved the coupons!"
+R01872,2025-06-19,1,Android,"Order arrived 61 minutes late, food was cold and nobody told me."
+R01873,2025-08-24,1,Android,One item missing from my order and I still paid in full.
+R01874,2025-04-29,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01875,2025-10-14,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01876,2025-08-01,1,Android,One item missing from my order and I still paid in full.
+R01877,2025-05-27,1,Android,So many extra charges! The menu price means nothing.
+R01878,2025-08-25,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01879,2025-09-07,5,Android,Best deals compared to other apps.
+R01880,2025-05-01,5,Android,Best deals compared to other apps.
+R01881,2025-12-24,4,Android,"Great discounts on first order, loved the coupons!"
+R01882,2025-06-06,2,Android,"Order arrived 24 minutes late, food was cold and nobody told me."
+R01883,2025-05-31,5,iOS,Best deals compared to other apps.
+R01884,2025-04-26,2,Android,"Promised 30 min, got it in 70. Never again."
+R01885,2025-05-15,1,Android,"Order arrived 67 minutes late, food was cold and nobody told me."
+R01886,2025-10-02,2,Android,Search is slow and the app freezes on my phone.
+R01887,2025-07-24,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01888,2025-09-12,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R01889,2025-04-07,1,Android,Missing items again. Third time this month.
+R01890,2025-11-07,3,iOS,Coupon would not apply and the app kept logging me out.
+R01891,2025-09-23,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01892,2025-04-01,1,Android,"Promised 30 min, got it in 70. Never again."
+R01893,2025-03-09,5,Android,Best deals compared to other apps.
+R01894,2025-12-12,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R01895,2025-10-26,2,Android,Missing items again. Third time this month.
+R01896,2025-05-15,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01897,2025-03-14,5,Android,"Arrived before time, rider was polite. Very happy."
+R01898,2025-03-01,5,iOS,Quick and reliable. Tracking was accurate.
+R01899,2025-11-17,2,Android,"Food arrived cold and soggy, packaging was poor."
+R01900,2025-11-01,4,Android,"Great discounts on first order, loved the coupons!"
+R01901,2025-09-09,1,Android,Missing items again. Third time this month.
+R01902,2025-08-26,2,iOS,"Received the wrong dish, half the order was missing."
+R01903,2025-11-07,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R01904,2025-08-12,2,Android,"Promised 30 min, got it in 70. Never again."
+R01905,2025-09-20,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01906,2025-09-04,1,Android,Customer care closed my ticket without solving anything.
+R01907,2025-11-22,5,iOS,Love the choice of cuisines and clean app design.
+R01908,2025-03-30,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01909,2025-12-22,1,iOS,Missing items again. Third time this month.
+R01910,2025-08-12,5,Android,"Great discounts on first order, loved the coupons!"
+R01911,2025-10-06,5,Android,Quick and reliable. Tracking was accurate.
+R01912,2025-04-25,4,Android,"Arrived before time, rider was polite. Very happy."
+R01913,2025-04-25,1,Android,Customer care closed my ticket without solving anything.
+R01914,2025-08-24,4,Android,Quick and reliable. Tracking was accurate.
+R01915,2025-04-26,2,Android,Search is slow and the app freezes on my phone.
+R01916,2025-05-29,4,Android,"Huge variety of restaurants, easy to find what I want."
+R01917,2025-11-09,3,Android,Fries were stale and the curry had leaked everywhere.
+R01918,2025-12-08,2,iOS,"Received the wrong dish, half the order was missing."
+R01919,2025-10-08,5,iOS,"Super fast delivery, hot food in 20 minutes."
+R01920,2025-10-13,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01921,2025-04-20,5,Android,"Nice offers and cashback, saves a lot of money."
+R01922,2025-05-24,2,iOS,Customer care closed my ticket without solving anything.
+R01923,2025-11-17,5,Android,Love the choice of cuisines and clean app design.
+R01924,2025-03-08,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01925,2025-06-27,2,Android,One item missing from my order and I still paid in full.
+R01926,2025-10-29,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01927,2025-09-28,1,Android,One item missing from my order and I still paid in full.
+R01928,2025-06-20,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01929,2025-11-16,3,iOS,Fries were stale and the curry had leaked everywhere.
+R01930,2025-11-08,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01931,2025-03-03,2,Android,One item missing from my order and I still paid in full.
+R01932,2025-05-16,3,Android,Fries were stale and the curry had leaked everywhere.
+R01933,2025-06-16,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01934,2025-09-11,3,Android,Coupon would not apply and the app kept logging me out.
+R01935,2025-03-04,4,Android,Quick and reliable. Tracking was accurate.
+R01936,2025-07-29,5,Android,Love the choice of cuisines and clean app design.
+R01937,2025-06-06,2,Android,Coupon would not apply and the app kept logging me out.
+R01938,2025-03-07,4,Android,"Arrived before time, rider was polite. Very happy."
+R01939,2025-07-07,1,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01940,2025-05-14,5,Android,Best deals compared to other apps.
+R01941,2025-10-17,1,Android,"Received the wrong dish, half the order was missing."
+R01942,2025-09-25,3,Android,Fries were stale and the curry had leaked everywhere.
+R01943,2025-03-05,4,iOS,"Arrived before time, rider was polite. Very happy."
+R01944,2025-03-24,4,Android,Quick and reliable. Tracking was accurate.
+R01945,2025-06-05,2,Android,Customer care closed my ticket without solving anything.
+R01946,2025-04-14,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01947,2025-07-10,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R01948,2025-06-23,1,iOS,"Order arrived 20 minutes late, food was cold and nobody told me."
+R01949,2025-09-06,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01950,2025-06-10,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R01951,2025-11-06,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R01952,2025-12-22,4,Android,"Super fast delivery, hot food in 20 minutes."
+R01953,2025-11-19,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01954,2025-09-25,1,Android,"Received the wrong dish, half the order was missing."
+R01955,2025-03-07,5,iOS,"Arrived before time, rider was polite. Very happy."
+R01956,2025-06-22,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01957,2025-09-26,5,iOS,"Nice offers and cashback, saves a lot of money."
+R01958,2025-08-18,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01959,2025-05-03,1,Android,"Promised 30 min, got it in 70. Never again."
+R01960,2025-03-03,5,Android,Best deals compared to other apps.
+R01961,2025-11-12,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R01962,2025-03-23,2,iOS,Fries were stale and the curry had leaked everywhere.
+R01963,2025-08-05,1,Android,"Received the wrong dish, half the order was missing."
+R01964,2025-04-14,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R01965,2025-12-15,4,Android,Love the choice of cuisines and clean app design.
+R01966,2025-08-16,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01967,2025-06-02,2,Android,App crashed on payment and I got charged twice.
+R01968,2025-07-17,2,Android,"Received the wrong dish, half the order was missing."
+R01969,2025-08-20,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R01970,2025-04-18,1,iOS,Missing items again. Third time this month.
+R01971,2025-08-24,1,Android,One item missing from my order and I still paid in full.
+R01972,2025-04-28,5,Android,Quick and reliable. Tracking was accurate.
+R01973,2025-07-01,4,Android,Quick and reliable. Tracking was accurate.
+R01974,2025-05-11,3,Android,Coupon would not apply and the app kept logging me out.
+R01975,2025-07-14,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01976,2025-10-10,1,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01977,2025-05-09,2,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01978,2025-05-23,5,Android,"Arrived before time, rider was polite. Very happy."
+R01979,2025-11-24,1,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01980,2025-11-13,5,Android,"Great discounts on first order, loved the coupons!"
+R01981,2025-03-16,2,Android,Coupon would not apply and the app kept logging me out.
+R01982,2025-05-02,4,Android,Best deals compared to other apps.
+R01983,2025-08-02,1,Android,"Received the wrong dish, half the order was missing."
+R01984,2025-09-29,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01985,2025-11-12,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R01986,2025-11-03,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R01987,2025-10-06,2,Android,"Received the wrong dish, half the order was missing."
+R01988,2025-11-15,2,Android,"Received the wrong dish, half the order was missing."
+R01989,2025-08-06,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01990,2025-06-22,2,Android,So many extra charges! The menu price means nothing.
+R01991,2025-08-07,5,Android,Best deals compared to other apps.
+R01992,2025-06-21,1,iOS,"Promised 30 min, got it in 70. Never again."
+R01993,2025-04-08,2,iOS,Support took two days to reply about my refund. Useless chatbot.
+R01994,2025-11-14,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R01995,2025-08-09,2,Android,Coupon would not apply and the app kept logging me out.
+R01996,2025-04-27,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01997,2025-04-27,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R01998,2025-11-11,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R01999,2025-08-06,1,iOS,"Raised a complaint, got copy paste replies and no refund."
+R02000,2025-07-15,5,iOS,Best deals compared to other apps.
+R02001,2025-11-03,1,Android,So many extra charges! The menu price means nothing.
+R02002,2025-05-08,5,iOS,"Great discounts on first order, loved the coupons!"
+R02003,2025-11-25,1,iOS,So many extra charges! The menu price means nothing.
+R02004,2025-08-03,2,Android,"Promised 30 min, got it in 70. Never again."
+R02005,2025-07-23,4,Android,"Super fast delivery, hot food in 20 minutes."
+R02006,2025-12-24,4,Android,"Huge variety of restaurants, easy to find what I want."
+R02007,2025-04-15,4,Android,"Great discounts on first order, loved the coupons!"
+R02008,2025-11-02,2,Android,Missing items again. Third time this month.
+R02009,2025-08-31,1,Android,One item missing from my order and I still paid in full.
+R02010,2025-03-09,5,iOS,Best deals compared to other apps.
+R02011,2025-08-09,5,Android,Quick and reliable. Tracking was accurate.
+R02012,2025-07-13,2,Android,"Received the wrong dish, half the order was missing."
+R02013,2025-07-10,5,Android,"Nice offers and cashback, saves a lot of money."
+R02014,2025-09-21,5,Android,Best deals compared to other apps.
+R02015,2025-12-17,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02016,2025-11-09,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R02017,2025-08-11,2,iOS,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02018,2025-11-14,2,Android,So many extra charges! The menu price means nothing.
+R02019,2025-12-09,2,iOS,"Received the wrong dish, half the order was missing."
+R02020,2025-06-18,2,Android,App crashed on payment and I got charged twice.
+R02021,2025-09-20,4,Android,"Huge variety of restaurants, easy to find what I want."
+R02022,2025-04-11,1,Android,"Order arrived 52 minutes late, food was cold and nobody told me."
+R02023,2025-06-29,2,Android,So many extra charges! The menu price means nothing.
+R02024,2025-03-17,3,Android,Search is slow and the app freezes on my phone.
+R02025,2025-10-27,2,iOS,So many extra charges! The menu price means nothing.
+R02026,2025-05-26,3,Android,"Food arrived cold and soggy, packaging was poor."
+R02027,2025-10-04,5,Android,Quick and reliable. Tracking was accurate.
+R02028,2025-12-21,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02029,2025-07-24,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R02030,2025-07-04,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R02031,2025-07-06,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R02032,2025-08-04,4,Android,Best deals compared to other apps.
+R02033,2025-03-08,4,Android,Best deals compared to other apps.
+R02034,2025-12-16,2,Android,Support took two days to reply about my refund. Useless chatbot.
+R02035,2025-10-10,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02036,2025-08-26,3,Android,Coupon would not apply and the app kept logging me out.
+R02037,2025-08-29,2,iOS,"Received the wrong dish, half the order was missing."
+R02038,2025-07-15,3,Android,Coupon would not apply and the app kept logging me out.
+R02039,2025-03-26,2,Android,"Order arrived 51 minutes late, food was cold and nobody told me."
+R02040,2025-10-03,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R02041,2025-05-11,2,iOS,"Received the wrong dish, half the order was missing."
+R02042,2025-12-17,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02043,2025-03-26,2,iOS,"Food arrived cold and soggy, packaging was poor."
+R02044,2025-10-07,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R02045,2025-12-08,2,Android,One item missing from my order and I still paid in full.
+R02046,2025-04-05,1,Android,"Promised 30 min, got it in 70. Never again."
+R02047,2025-04-10,4,Android,"Super fast delivery, hot food in 20 minutes."
+R02048,2025-08-30,2,Android,"Order arrived 34 minutes late, food was cold and nobody told me."
+R02049,2025-10-11,5,iOS,Best deals compared to other apps.
+R02050,2025-04-16,2,Android,App crashed on payment and I got charged twice.
+R02051,2025-09-29,2,Android,Fries were stale and the curry had leaked everywhere.
+R02052,2025-12-13,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R02053,2025-08-15,3,iOS,Coupon would not apply and the app kept logging me out.
+R02054,2025-11-17,3,Android,"Food arrived cold and soggy, packaging was poor."
+R02055,2025-12-21,5,Android,Quick and reliable. Tracking was accurate.
+R02056,2025-10-17,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02057,2025-12-04,1,iOS,Customer care closed my ticket without solving anything.
+R02058,2025-12-14,5,Android,"Great discounts on first order, loved the coupons!"
+R02059,2025-05-14,2,Android,App crashed on payment and I got charged twice.
+R02060,2025-08-06,5,Android,"Super fast delivery, hot food in 20 minutes."
+R02061,2025-11-13,5,Android,"Arrived before time, rider was polite. Very happy."
+R02062,2025-10-20,4,Android,Best deals compared to other apps.
+R02063,2025-10-03,2,Android,Coupon would not apply and the app kept logging me out.
+R02064,2025-10-07,3,iOS,App crashed on payment and I got charged twice.
+R02065,2025-07-03,1,Android,"Received the wrong dish, half the order was missing."
+R02066,2025-12-05,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02067,2025-10-25,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02068,2025-11-06,4,Android,"Huge variety of restaurants, easy to find what I want."
+R02069,2025-04-21,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R02070,2025-06-14,2,iOS,"Raised a complaint, got copy paste replies and no refund."
+R02071,2025-11-11,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R02072,2025-06-25,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R02073,2025-04-25,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R02074,2025-10-24,3,Android,Search is slow and the app freezes on my phone.
+R02075,2025-10-20,3,iOS,App crashed on payment and I got charged twice.
+R02076,2025-07-16,1,iOS,"Received the wrong dish, half the order was missing."
+R02077,2025-12-01,5,Android,"Nice offers and cashback, saves a lot of money."
+R02078,2025-12-25,2,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R02079,2025-11-01,2,Android,Search is slow and the app freezes on my phone.
+R02080,2025-08-17,2,Android,"Promised 30 min, got it in 70. Never again."
+R02081,2025-06-28,5,Android,Best deals compared to other apps.
+R02082,2025-11-05,1,Android,Customer care closed my ticket without solving anything.
+R02083,2025-09-13,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02084,2025-04-03,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02085,2025-07-02,4,Android,"Super fast delivery, hot food in 20 minutes."
+R02086,2025-12-06,4,Android,Best deals compared to other apps.
+R02087,2025-10-17,1,Android,Missing items again. Third time this month.
+R02088,2025-10-11,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02089,2025-06-14,1,Android,Customer care closed my ticket without solving anything.
+R02090,2025-08-30,2,iOS,So many extra charges! The menu price means nothing.
+R02091,2025-10-03,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R02092,2025-11-22,2,Android,"Promised 30 min, got it in 70. Never again."
+R02093,2025-07-23,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02094,2025-04-01,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02095,2025-07-02,1,Android,So many extra charges! The menu price means nothing.
+R02096,2025-07-17,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02097,2025-05-01,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R02098,2025-11-04,2,Android,"Promised 30 min, got it in 70. Never again."
+R02099,2025-12-19,1,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02100,2025-08-06,2,iOS,Search is slow and the app freezes on my phone.
+R02101,2025-05-29,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R02102,2025-09-21,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02103,2025-07-25,1,Android,Support took two days to reply about my refund. Useless chatbot.
+R02104,2025-11-01,4,Android,"Huge variety of restaurants, easy to find what I want."
+R02105,2025-03-15,1,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02106,2025-06-13,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R02107,2025-04-14,5,Android,Best deals compared to other apps.
+R02108,2025-10-04,1,Android,"Promised 30 min, got it in 70. Never again."
+R02109,2025-10-24,3,iOS,Coupon would not apply and the app kept logging me out.
+R02110,2025-06-21,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02111,2025-08-20,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02112,2025-08-31,2,iOS,Surprise taxes and surge fee at the last step. Felt cheated.
+R02113,2025-03-13,5,Android,"Huge variety of restaurants, easy to find what I want."
+R02114,2025-06-24,5,Android,"Nice offers and cashback, saves a lot of money."
+R02115,2025-03-07,1,iOS,"Order arrived 32 minutes late, food was cold and nobody told me."
+R02116,2025-06-03,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R02117,2025-06-15,3,iOS,Search is slow and the app freezes on my phone.
+R02118,2025-10-19,3,Android,App crashed on payment and I got charged twice.
+R02119,2025-07-07,1,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02120,2025-09-02,1,Android,"Order arrived 40 minutes late, food was cold and nobody told me."
+R02121,2025-08-17,1,iOS,Customer care closed my ticket without solving anything.
+R02122,2025-09-08,4,Android,"Nice offers and cashback, saves a lot of money."
+R02123,2025-12-08,2,Android,So many extra charges! The menu price means nothing.
+R02124,2025-10-02,2,Android,So many extra charges! The menu price means nothing.
+R02125,2025-08-25,2,Android,"Promised 30 min, got it in 70. Never again."
+R02126,2025-08-18,1,Android,"Raised a complaint, got copy paste replies and no refund."
+R02127,2025-04-05,3,Android,Search is slow and the app freezes on my phone.
+R02128,2025-11-04,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02129,2025-11-07,2,Android,"Order arrived 49 minutes late, food was cold and nobody told me."
+R02130,2025-07-11,2,Android,"Received the wrong dish, half the order was missing."
+R02131,2025-04-11,1,Android,Customer care closed my ticket without solving anything.
+R02132,2025-05-29,1,Android,"Received the wrong dish, half the order was missing."
+R02133,2025-08-30,1,Android,"Order arrived 34 minutes late, food was cold and nobody told me."
+R02134,2025-05-05,1,Android,Missing items again. Third time this month.
+R02135,2025-07-02,2,Android,"Received the wrong dish, half the order was missing."
+R02136,2025-10-25,5,iOS,"Arrived before time, rider was polite. Very happy."
+R02137,2025-11-21,1,Android,"Order arrived 73 minutes late, food was cold and nobody told me."
+R02138,2025-12-23,2,iOS,"Received the wrong dish, half the order was missing."
+R02139,2025-05-12,2,Android,Fries were stale and the curry had leaked everywhere.
+R02140,2025-05-23,1,iOS,"Order arrived 27 minutes late, food was cold and nobody told me."
+R02141,2025-05-01,1,Android,So many extra charges! The menu price means nothing.
+R02142,2025-11-28,4,Android,Best deals compared to other apps.
+R02143,2025-08-31,2,iOS,App crashed on payment and I got charged twice.
+R02144,2025-08-14,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R02145,2025-11-30,2,Android,"Food arrived cold and soggy, packaging was poor."
+R02146,2025-09-29,5,Android,"Super fast delivery, hot food in 20 minutes."
+R02147,2025-07-10,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R02148,2025-11-21,2,Android,"Order arrived 27 minutes late, food was cold and nobody told me."
+R02149,2025-03-16,4,iOS,"Arrived before time, rider was polite. Very happy."
+R02150,2025-11-13,2,Android,Price in the cart jumped when I hit pay. Please show the full price early.
+R02151,2025-10-05,2,Android,"Food arrived cold and soggy, packaging was poor."
+R02152,2025-04-18,3,iOS,App crashed on payment and I got charged twice.
+R02153,2025-11-09,1,Android,"Promised 30 min, got it in 70. Never again."
+R02154,2025-07-23,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02155,2025-04-29,1,Android,"Order arrived 34 minutes late, food was cold and nobody told me."
+R02156,2025-11-14,2,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R02157,2025-09-22,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R02158,2025-08-16,1,Android,Missing items again. Third time this month.
+R02159,2025-08-05,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02160,2025-06-16,4,Android,"Huge variety of restaurants, easy to find what I want."
+R02161,2025-03-20,4,Android,"Arrived before time, rider was polite. Very happy."
+R02162,2025-09-08,5,iOS,"Great discounts on first order, loved the coupons!"
+R02163,2025-09-21,2,Android,"Order arrived 36 minutes late, food was cold and nobody told me."
+R02164,2025-08-28,1,Android,"Received the wrong dish, half the order was missing."
+R02165,2025-05-22,3,Android,Fries were stale and the curry had leaked everywhere.
+R02166,2025-07-31,2,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R02167,2025-07-07,1,iOS,"Promised 30 min, got it in 70. Never again."
+R02168,2025-04-08,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02169,2025-11-23,3,Android,Fries were stale and the curry had leaked everywhere.
+R02170,2025-06-12,1,iOS,"Order arrived 22 minutes late, food was cold and nobody told me."
+R02171,2025-10-27,3,Android,Fries were stale and the curry had leaked everywhere.
+R02172,2025-12-14,1,Android,Always late in the evening. I stopped ordering for lunch at the office.
+R02173,2025-11-01,2,Android,Customer care closed my ticket without solving anything.
+R02174,2025-04-04,1,Android,Surprise taxes and surge fee at the last step. Felt cheated.
+R02175,2025-05-14,3,iOS,"Food arrived cold and soggy, packaging was poor."
+R02176,2025-08-20,3,Android,Search is slow and the app freezes on my phone.
+R02177,2025-06-04,4,iOS,Quick and reliable. Tracking was accurate.
+R02178,2025-06-24,1,iOS,Always late in the evening. I stopped ordering for lunch at the office.
+R02179,2025-09-24,2,iOS,One item missing from my order and I still paid in full.
+R02180,2025-07-22,4,Android,Best deals compared to other apps.
+R02181,2025-10-07,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02182,2025-07-25,4,Android,Best deals compared to other apps.
+R02183,2025-12-24,2,Android,"Promised 30 min, got it in 70. Never again."
+R02184,2025-03-17,1,iOS,Price in the cart jumped when I hit pay. Please show the full price early.
+R02185,2025-05-28,5,iOS,Love the choice of cuisines and clean app design.
+R02186,2025-08-23,5,Android,Best deals compared to other apps.
+R02187,2025-07-25,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02188,2025-12-09,2,Android,"Raised a complaint, got copy paste replies and no refund."
+R02189,2025-10-01,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02190,2025-04-26,4,iOS,Quick and reliable. Tracking was accurate.
+R02191,2025-08-27,4,Android,"Great discounts on first order, loved the coupons!"
+R02192,2025-04-24,2,Android,Delivery took forever. The ETA kept changing and it showed up an hour later.
+R02193,2025-08-22,2,Android,"Delivery fee and platform charges appeared only at checkout. Food cost 200, paid 340."
+R02194,2025-10-07,1,iOS,So many extra charges! The menu price means nothing.
+R02195,2025-04-02,4,Android,Love the choice of cuisines and clean app design.
+R02196,2025-09-14,2,Android,"Received the wrong dish, half the order was missing."
+R02197,2025-06-08,2,iOS,"Order arrived 73 minutes late, food was cold and nobody told me."
+R02198,2025-12-02,5,Android,"Great discounts on first order, loved the coupons!"
+R02199,2025-11-09,3,iOS,"Food arrived cold and soggy, packaging was poor."

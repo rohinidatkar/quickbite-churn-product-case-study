@@ -1,0 +1,7 @@
+driver,odds_ratio,lo,hi,share_of_first_orders_pct,churn_if_present_pct,churn_if_absent_pct
+Used a promo,1.03,0.92,1.16,39.36,12.83,12.42
+Delivery fee ≥ ₹49,1.07,0.94,1.2,32.38,12.97,12.4
+Missing item,1.47,1.14,1.81,6.6,17.93,12.21
+Support >24h to resolve,1.55,1.23,1.97,3.91,25.8,12.05
+Late >15 min,1.62,1.44,1.86,20.29,17.82,11.25
+Order cancelled,2.54,2.07,3.11,4.24,27.7,11.91
